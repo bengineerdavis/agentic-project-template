@@ -1,0 +1,18 @@
+"backlog/tasks/apt-1 - Scaffold-the-repository.md"
+  h_3789f648fd203c 4,6,26
+"backlog/tasks/apt-12 - Adopt-worktrunk-as-the-L1-isolation-tool---design.md"
+  h_3789f648fd203c 4,6,25
+"backlog/tasks/apt-15 - Publish-to-GitHub.md"
+  h_3789f648fd203c 1-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8f957beb8641cd1da0aaa5223d6a40dd7a85df90",
+  "prompts": {},
+  "humans": {
+    "h_3789f648fd203c": {
+      "author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
