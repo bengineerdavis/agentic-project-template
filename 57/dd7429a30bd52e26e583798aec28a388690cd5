@@ -1,0 +1,67 @@
+template/.context/ai-rules.md.jinja
+  s_655e258bb123b4::t_d6a3aefd6d2241 17-18
+  s_655e258bb123b4::t_2cee6020ece952 14-16
+  s_2725e896a3313a::t_25a6995a94d2f6 1-13,19-44
+fragments/agents-md-section.md
+  s_655e258bb123b4::t_62d3f7772a0627 17-18
+  s_655e258bb123b4::t_c0659ca41cf012 15-16
+  s_2725e896a3313a::t_0677929d8ba928 1-14,19-20
+fragments/prek-layer.toml
+  s_655e258bb123b4::t_d844f958ee200f 21-28
+  s_2725e896a3313a::t_42f3706d326e77 1-20
+template/.opencode/agents/review-deep.md.jinja
+  s_655e258bb123b4::t_32bf58a1ccc89b 24
+  s_2725e896a3313a::t_9d395ecc11ec74 1-23,25-26
+template/.agents/skills/review-findings/SKILL.md.jinja
+  s_655e258bb123b4::t_31a00307a449ce 20-21
+  s_2725e896a3313a::t_08d59f5a326f15 1-19,22-30
+fragments/mise-layer.toml
+  s_655e258bb123b4::t_1c07d6fe8d4343 23-26,28-31
+  s_655e258bb123b4::t_19d297d04f27cd 27
+  s_655e258bb123b4::t_d498e4917584e1 20-22,32-45,65-67,70,74-76,79
+  s_2725e896a3313a::t_6793df7ad8d088 1-19,46-64,68-69,71-73,77-78
+copier.yml
+  s_2725e896a3313a::t_9cfdba93fda876 1-38
+fragments/gitignore-layer.txt
+  s_2725e896a3313a::t_41f8bb260c1246 1-4
+template/.agentic-answers.yml.jinja
+  s_2725e896a3313a::t_2324b1c5ada376 1-3
+template/.agents/skills/add-mcp/SKILL.md.jinja
+  s_2725e896a3313a::t_6cd053f170445c 1-35
+template/.alint.yml
+  s_2725e896a3313a::t_98558bec426230 1-8
+template/.context/glossary.md.jinja
+  s_2725e896a3313a::t_1543c4e5afcf60 1-23
+template/.opencode/opencode.json.jinja
+  s_2725e896a3313a::t_194b5b38625bef 1-7
+template/agents.toml.jinja
+  s_2725e896a3313a::t_71ec12de03c5e5 1-30
+template/docs/experiments.md.jinja
+  s_2725e896a3313a::t_c89b0ee174c3f8 1-20
+template/docs/references.md.jinja
+  s_2725e896a3313a::t_c132b0f309c61e 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "57dd7429a30bd52e26e583798aec28a388690cd5",
+  "prompts": {},
+  "sessions": {
+    "s_2725e896a3313a": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ed3de9e0fffepBjOoegbCS9mYe",
+        "model": "z-ai/glm-5.3-flash"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    },
+    "s_655e258bb123b4": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ed325e8eaffegrD6WiEGwd4POP",
+        "model": "z-ai/glm-5.3-flash"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
