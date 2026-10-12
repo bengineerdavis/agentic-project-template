@@ -1,0 +1,67 @@
+mise.toml
+  s_655e258bb123b4::t_3fc405c8ed18b0 40-59
+  s_655e258bb123b4::t_c2b46e821569d1 17-20
+  s_2725e896a3313a::t_b31ecb9c5515a1 1-16,21-39,60-65
+tests/test_stamp.py
+  s_655e258bb123b4::t_14c3fd2d39aada 14,40,105-120,123
+  s_655e258bb123b4::t_4b5005b1bdbf8b 82-104
+  s_2725e896a3313a::t_c9a557bd1bbf40 1-13,15-39,41-81,121-122,124-133
+pyproject.toml
+  s_655e258bb123b4::t_0f712517ef6313 7-8
+  s_655e258bb123b4::t_0298d1351a0ab4 30
+  s_2725e896a3313a::t_129fe384ee022e 1-6,9-29,31-38
+src/agentic_project_template/cli.py
+  s_655e258bb123b4::t_f4b3aa6f8b4eba 59,95,118-143
+  s_655e258bb123b4::t_45f3c6c675062d 82-90,92-94
+  s_655e258bb123b4::t_eed3cbd22fbc43 16-18
+  s_2725e896a3313a::t_d5420039a093f1 1-15,19-58,60-81,91,96-117,144-150
+src/agentic_project_template/merge.py
+  s_655e258bb123b4::t_733f50f07d5db2 46-47,53,64,72,79,92-139,150-151,158,207
+  s_655e258bb123b4::t_93e7812ff660e4 144,187-189
+  s_655e258bb123b4::t_b4e89d7fc9acd2 149,152-157
+  s_2725e896a3313a::t_a25cff3974a9e9 1-45,48-52,54-63,65-71,73-78,80-91,140-143,145-148,159-186,190-206,208
+src/agentic_project_template/stamp.py
+  s_655e258bb123b4::t_e550a5f567ec33 82
+  s_655e258bb123b4::t_d75b50b821c50f 84,105-162,165
+  s_655e258bb123b4::t_e809368191a1dc 65-75
+  s_655e258bb123b4::t_59432ee970555a 32-34
+  s_655e258bb123b4::t_44b22db1eca4cf 48-51
+  s_2725e896a3313a::t_238f650453d11f 1-31,35-47,52-64,76-81,83,85-104,163-164
+tests/test_merge.py
+  s_655e258bb123b4::t_4e3fccaa7cb4e3 26,50,55,57,67-97,106
+  s_2725e896a3313a::t_3e16e7b481b5f2 1-25,27-49,51-54,56,58-66,98-105,107-147
+prek.toml
+  s_2725e896a3313a::t_e532444d670ffe 1-23
+src/agentic_project_template/__init__.py
+  s_2725e896a3313a::t_2b744665944f43 1
+tests/conftest.py
+  s_2725e896a3313a::t_604f3a5e7225cd 1-11
+tests/test_cli.py
+  s_2725e896a3313a::t_3e82e495121c09 1-21
+uv.lock
+  s_2725e896a3313a::t_45856aa0a731ec 1-686
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5d6684834bea47da221cb853d957e9fc7ac3c83b",
+  "prompts": {},
+  "sessions": {
+    "s_2725e896a3313a": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ed3de9e0fffepBjOoegbCS9mYe",
+        "model": "z-ai/glm-5.3-flash"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    },
+    "s_655e258bb123b4": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ed325e8eaffegrD6WiEGwd4POP",
+        "model": "z-ai/glm-5.3-flash"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
