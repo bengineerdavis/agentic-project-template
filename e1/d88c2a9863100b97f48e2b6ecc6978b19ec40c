@@ -1,0 +1,14 @@
+"backlog/tasks/apt-16 - Evaluate-cc-copier-cat-relationship-with-this-CLI.md"
+  h_3789f648fd203c 1-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e1d88c2a9863100b97f48e2b6ecc6978b19ec40c",
+  "prompts": {},
+  "humans": {
+    "h_3789f648fd203c": {
+      "author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
