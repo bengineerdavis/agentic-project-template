@@ -1,0 +1,47 @@
+backlog/config.yml
+  s_2725e896a3313a::t_1c0cdf8cd2063d 1-17
+"backlog/tasks/apt-1 - Scaffold-the-repository.md"
+  s_2725e896a3313a::t_eed9be7ada3fe3 1-36
+"backlog/tasks/apt-10 - Stamp-opencode-LSP-wiring-python-alint-lsp.md"
+  s_2725e896a3313a::t_c084101032ed0f 1-37
+"backlog/tasks/apt-11 - LSP-contract-for-other-agents-any-agent-I-want.md"
+  s_2725e896a3313a::t_e512c4d59e65f5 1-34
+"backlog/tasks/apt-12 - Adopt-worktrunk-as-the-L1-isolation-tool---design.md"
+  s_2725e896a3313a::t_9bfb23b9cd72d7 1-35
+"backlog/tasks/apt-13 - Stamp-worktrunk-wiring-into-projects.md"
+  s_2725e896a3313a::t_94e0d9d8c1b036 1-35
+"backlog/tasks/apt-14 - Worktree-per-task-workflow-wired-into-tasking.md"
+  s_2725e896a3313a::t_b7f268bfa0de3a 1-35
+"backlog/tasks/apt-2 - Verify-with-base-composition-against-a-real-base.md"
+  s_2725e896a3313a::t_46a741957001d6 1-34
+"backlog/tasks/apt-3 - Verify-roborev-delivery-into-opencode-sessions.md"
+  s_2725e896a3313a::t_f9bd155125ef44 1-33
+"backlog/tasks/apt-4 - Publish-the-aboyeur-skill.md"
+  s_2725e896a3313a::t_d25e7918988dff 1-34
+"backlog/tasks/apt-5 - Port-git-ai-opt-in-from-copier-mise-sandbox.md"
+  s_2725e896a3313a::t_356629efdbc849 1-34
+"backlog/tasks/apt-6 - Real-stamp-on-a-real-project.md"
+  s_2725e896a3313a::t_0cfbfa4c924ec0 1-34
+"backlog/tasks/apt-7 - Naming-watchlist-handoff.md"
+  s_2725e896a3313a::t_03d8da29ed070b 1-33
+"backlog/tasks/apt-8 - Design-session-decisions-recorded.md"
+  s_2725e896a3313a::t_9fbbba29c00c63 1-33
+"backlog/tasks/apt-9 - Design-LSP-support-layer-placement-and-agent-agnostic-wiring-strategy.md"
+  s_2725e896a3313a::t_0dd2376372020d 1-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0f80c871bd4bac617bb0b926fdb1b98054d6ec53",
+  "prompts": {},
+  "sessions": {
+    "s_2725e896a3313a": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ed3de9e0fffepBjOoegbCS9mYe",
+        "model": "z-ai/glm-5.3-flash"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
