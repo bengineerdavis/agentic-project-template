@@ -1,0 +1,14 @@
+"backlog/tasks/apt-17 - Refresh-python-cli-template-as-the-base-project-layer.md"
+  h_3789f648fd203c 1-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c4cfe0dead6ee484b9c00a79a82e48c369eff5d2",
+  "prompts": {},
+  "humans": {
+    "h_3789f648fd203c": {
+      "author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
