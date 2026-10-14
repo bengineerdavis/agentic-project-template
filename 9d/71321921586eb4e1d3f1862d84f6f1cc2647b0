@@ -1,0 +1,14 @@
+"backlog/tasks/apt-12 - Adopt-worktrunk-as-the-L1-isolation-tool---design.md"
+  h_3789f648fd203c 6,26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9d71321921586eb4e1d3f1862d84f6f1cc2647b0",
+  "prompts": {},
+  "humans": {
+    "h_3789f648fd203c": {
+      "author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
