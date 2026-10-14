@@ -1,0 +1,14 @@
+.config/wt.toml
+  h_3789f648fd203c 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "794c8bea0e06d19fa2613ab7086bd72ddc5e2e94",
+  "prompts": {},
+  "humans": {
+    "h_3789f648fd203c": {
+      "author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
