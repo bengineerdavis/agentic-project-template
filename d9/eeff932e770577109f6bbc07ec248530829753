@@ -1,0 +1,14 @@
+"backlog/tasks/apt-13 - Stamp-worktrunk-wiring-into-projects.md"
+  h_3789f648fd203c 4,6,25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d9eeff932e770577109f6bbc07ec248530829753",
+  "prompts": {},
+  "humans": {
+    "h_3789f648fd203c": {
+      "author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
