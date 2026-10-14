@@ -1,0 +1,37 @@
+ARCHITECTURE.md
+  s_655e258bb123b4::t_11e75226f621a9 167
+fragments/mise-layer.toml
+  s_655e258bb123b4::t_1a96ebc56d7b14 17
+src/agentic_project_template/stamp.py
+  s_655e258bb123b4::t_aae810b74cf94e 137-144
+fragments/wt-layer.toml
+  s_655e258bb123b4::t_acc8d1666d65d0 1-10
+tests/test_stamp.py
+  s_655e258bb123b4::t_036f8534447f68 105-127
+mise.toml
+  s_2725e896a3313a::t_c4ea071db7002d 13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "23f88629b039254de941be66aa9422c83bd41909",
+  "prompts": {},
+  "sessions": {
+    "s_2725e896a3313a": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ed3de9e0fffepBjOoegbCS9mYe",
+        "model": "z-ai/glm-5.3-flash"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    },
+    "s_655e258bb123b4": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ed325e8eaffegrD6WiEGwd4POP",
+        "model": "z-ai/glm-5.3-flash"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
