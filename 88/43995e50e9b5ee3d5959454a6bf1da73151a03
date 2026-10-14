@@ -1,0 +1,24 @@
+template/.context/ai-rules.md.jinja
+  s_655e258bb123b4::t_4ccd91cd009180 19
+tests/test_stamp.py
+  s_655e258bb123b4::t_eeffc0fcbaff6a 128-137
+template/docs/task-workflow.md.jinja
+  s_655e258bb123b4::t_7af8012bd4ce4c 9-10,22-25,27
+  s_655e258bb123b4::t_26a075cb132303 1-8,11-21,26,28-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8843995e50e9b5ee3d5959454a6bf1da73151a03",
+  "prompts": {},
+  "sessions": {
+    "s_655e258bb123b4": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ed325e8eaffegrD6WiEGwd4POP",
+        "model": "z-ai/glm-5.3-flash"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
