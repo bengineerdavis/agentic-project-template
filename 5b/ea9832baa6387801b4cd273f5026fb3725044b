@@ -1,0 +1,19 @@
+"backlog/tasks/apt-18 - Approve-skillet-in-global-mise-config-machine-environment.md"
+  s_2725e896a3313a::t_9ca58bb5710cee 1-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5bea9832baa6387801b4cd273f5026fb3725044b",
+  "prompts": {},
+  "sessions": {
+    "s_2725e896a3313a": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ed3de9e0fffepBjOoegbCS9mYe",
+        "model": "z-ai/glm-5.3-flash"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
