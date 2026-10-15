@@ -1,0 +1,14 @@
+"backlog/tasks/apt-14 - Worktree-per-task-workflow-wired-into-tasking.md"
+  h_3789f648fd203c 4,6,25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4748bbaeb50b636146f40949e072e6b645a696c2",
+  "prompts": {},
+  "humans": {
+    "h_3789f648fd203c": {
+      "author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
