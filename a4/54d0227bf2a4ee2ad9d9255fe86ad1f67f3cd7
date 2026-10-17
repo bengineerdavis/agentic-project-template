@@ -1,0 +1,21 @@
+mise.toml
+  s_4fe633425d5971::t_dca338facc6e76 31-36
+fragments/mise-layer.toml
+  s_4fe633425d5971::t_dca338facc6e76 24-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a454d0227bf2a4ee2ad9d9255fe86ad1f67f3cd7",
+  "prompts": {},
+  "sessions": {
+    "s_4fe633425d5971": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_eca352abdffecRhqZYkUTl8WW9",
+        "model": "z-ai/glm-5.3-flash"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
