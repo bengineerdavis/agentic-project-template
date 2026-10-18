@@ -1,0 +1,45 @@
+"backlog/tasks/apt-17 - Refresh-python-cli-template-as-the-base-project-layer.md"
+  s_2b6fb4944a1d35::t_f1983fe87b9b98 4,6,25
+"backlog/tasks/apt-2 - Verify-with-base-composition-against-a-real-base.md"
+  s_2b6fb4944a1d35::t_00021b8708da7b 4,6,24
+"backlog/tasks/apt-20 - Tool-docs-reference-library-deterministic-pull-agent-distill-namespaced-per-tool.md"
+  s_e782e2a56bddfd::t_25f1d0b43be509 1-39
+"backlog/tasks/apt-21 - Unblock-roborev-reviews-on-this-machine-opencode-V1-cannot-parse-the-V2-global-config.md"
+  s_88c009652e31cd::t_81d7fc33c628e8 1-36
+"backlog/tasks/apt-3 - Verify-roborev-delivery-into-opencode-sessions.md"
+  s_2b6fb4944a1d35::t_9274689657a15d 4,6,23
+"backlog/tasks/apt-6 - Real-stamp-on-a-real-project.md"
+  s_2b6fb4944a1d35::t_6e079af685a822 4,6,24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4662f556439d4961a8c92819821fe71a8e0b6ae3",
+  "prompts": {},
+  "sessions": {
+    "s_2b6fb4944a1d35": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_eeb6e6211ffeJe8SdjyhXzT4LG",
+        "model": "z-ai/glm-5.3-flash"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    },
+    "s_88c009652e31cd": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_eca3487dbffe7dmwbNY6Ro4Tu1",
+        "model": "z-ai/glm-5.3-flash"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    },
+    "s_e782e2a56bddfd": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_f012126fdffePEfisYIYnHjGHg",
+        "model": "~deepseek/deepseek-pro-latest"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
