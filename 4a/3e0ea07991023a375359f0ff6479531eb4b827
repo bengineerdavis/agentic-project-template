@@ -1,0 +1,14 @@
+fragments/mise-layer.toml
+  h_3789f648fd203c 9-15,32-33,36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4a3e0ea07991023a375359f0ff6479531eb4b827",
+  "prompts": {},
+  "humans": {
+    "h_3789f648fd203c": {
+      "author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
