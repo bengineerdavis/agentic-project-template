@@ -1,0 +1,26 @@
+HANDOFF.md
+  s_ec52774423893d::t_36f29227007d22 42,45-46
+  s_ec52774423893d::t_95f09f8efd197d 200-202
+  s_ec52774423893d::t_4dd3da1e72e905 236-238
+  s_ec52774423893d::t_746b890cfb9bad 139-175
+  s_ec52774423893d::t_b215e87264d3ae 186-199,203-235
+  s_ec52774423893d::t_c37b69d7f9886a 1,6-27
+  s_ec52774423893d::t_ae12ad91fa7fea 74-82
+  s_ec52774423893d::t_64b1532625060d 242-248
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c134bf149d9303453ae3996aec5391d8fcf5c78c",
+  "prompts": {},
+  "sessions": {
+    "s_ec52774423893d": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_eb3228588ffeaSrHgxDT1p5Szv",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
