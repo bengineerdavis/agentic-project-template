@@ -1,0 +1,21 @@
+"backlog/tasks/apt-15 - Publish-to-GitHub.md"
+  s_2b6fb4944a1d35::t_17567ff4e7a22a 4,6,23
+"backlog/tasks/apt-18 - Approve-skillet-in-global-mise-config-machine-environment.md"
+  s_2b6fb4944a1d35::t_7749453bbc26f1 6,26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9fb4d31ff28313829f43e216159d7c8dfdba936d",
+  "prompts": {},
+  "sessions": {
+    "s_2b6fb4944a1d35": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_eeb6e6211ffeJe8SdjyhXzT4LG",
+        "model": "z-ai/glm-5.3-flash"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
