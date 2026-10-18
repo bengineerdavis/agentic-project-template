@@ -1,0 +1,14 @@
+fragments/gitignore-layer.txt
+  h_3789f648fd203c 5-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ffcb4d58992c340096fd9e109115c3134a98ef05",
+  "prompts": {},
+  "humans": {
+    "h_3789f648fd203c": {
+      "author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
