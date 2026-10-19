@@ -1,0 +1,21 @@
+fragments/mise-layer.toml
+  s_ba208407ed3545::t_9f079235b2e2f3 32,37
+tests/test_stamp.py
+  s_ba208407ed3545::t_d319c3fb8663d3 1,168-185
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "93bdec68eaaff7a7a524178e84d6045808df8dca",
+  "prompts": {},
+  "sessions": {
+    "s_ba208407ed3545": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_eb00c229dffeNaUlXnpvWPp62J",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
