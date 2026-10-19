@@ -1,0 +1,38 @@
+HANDOFF.md
+  s_c8b8a393bc5900::t_ab1e5a74724521 42
+  s_2b6fb4944a1d35::t_5cb5e19e655898 215-216,218-221
+mise.toml
+  s_c8b8a393bc5900::t_7eef4aaa773c7d 16-37
+  s_c8b8a393bc5900::t_ed50b8724404e8 62
+  s_2b6fb4944a1d35::t_1563315e75c1ca 38
+fragments/mise-layer.toml
+  s_c8b8a393bc5900::t_bc4ac692b8ac2d 20-42
+  s_c8b8a393bc5900::t_9bcf654962bd8a 55
+  s_2b6fb4944a1d35::t_c2e348c4fe8f06 43
+tests/test_stamp.py
+  s_c8b8a393bc5900::t_cfb7b8eff9e916 174-176,183-188
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7e07e72b13b45b892d9b2b414442969cfed795a0",
+  "prompts": {},
+  "sessions": {
+    "s_2b6fb4944a1d35": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_eeb6e6211ffeJe8SdjyhXzT4LG",
+        "model": "z-ai/glm-5.3-flash"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    },
+    "s_c8b8a393bc5900": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ead7aec45ffeoSQ25buyOX6OWc",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
