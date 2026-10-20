@@ -1,0 +1,21 @@
+ARCHITECTURE.md
+  s_c83d13e08141d4::t_b147ebb7264010 165
+spec.md
+  s_c83d13e08141d4::t_5d71d4cbefa748 147-162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e3406889d1d5fc547d1c7ad8c4bbb58d2c5ff7a5",
+  "prompts": {},
+  "sessions": {
+    "s_c83d13e08141d4": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_eab5f9c77ffe9lTGIpPn25XMgS",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
