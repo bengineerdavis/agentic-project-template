@@ -1,0 +1,21 @@
+"backlog/tasks/apt-21 - Unblock-roborev-reviews-on-this-machine-opencode-V1-cannot-parse-the-V2-global-config.md"
+  s_c83d13e08141d4::t_60cfb6901fb8ad 5,7,18-20,32
+"backlog/tasks/apt-3 - Verify-roborev-delivery-into-opencode-sessions.md"
+  s_c83d13e08141d4::t_60cfb6901fb8ad 6,24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "709956d41b8e77d529bcc75e11031bf8bffbfde9",
+  "prompts": {},
+  "sessions": {
+    "s_c83d13e08141d4": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_eab5f9c77ffe9lTGIpPn25XMgS",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
