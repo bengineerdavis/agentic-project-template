@@ -1,0 +1,27 @@
+tests/test_stamp.py
+  s_c83d13e08141d4::t_52a93045d5e5db 72-91
+tests/test_merge.py
+  s_c83d13e08141d4::t_ba8b568dc3b053 6
+  s_c83d13e08141d4::t_bce25c7007d0a2 45-85
+src/agentic_project_template/stamp.py
+  s_c83d13e08141d4::t_ca1b7af27706bf 27
+  s_c83d13e08141d4::t_d2e9e8ba2df761 122
+src/agentic_project_template/merge.py
+  s_c83d13e08141d4::t_07f738f64c23c0 92-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d5620c250d0f2411fbf6b51c870c969025898baf",
+  "prompts": {},
+  "sessions": {
+    "s_c83d13e08141d4": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_eab5f9c77ffe9lTGIpPn25XMgS",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
