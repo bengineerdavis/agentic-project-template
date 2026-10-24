@@ -1,0 +1,19 @@
+"backlog/tasks/apt-19 - Report-aube-lock-dir-upstream-default-to-user-space-not-shared-tmp.md"
+  s_c83d13e08141d4::t_a3f36c7ca11a55 4,6,23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "eb954466662bd2a159cf10449286c913cf5cb57c",
+  "prompts": {},
+  "sessions": {
+    "s_c83d13e08141d4": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_eab5f9c77ffe9lTGIpPn25XMgS",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
