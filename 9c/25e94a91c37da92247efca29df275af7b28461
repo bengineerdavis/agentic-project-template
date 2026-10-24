@@ -1,0 +1,20 @@
+HANDOFF.md
+  s_c83d13e08141d4::t_ed333e35831963 106-108
+  s_c83d13e08141d4::t_8c9af2c8edbf70 205-208,250
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9c25e94a91c37da92247efca29df275af7b28461",
+  "prompts": {},
+  "sessions": {
+    "s_c83d13e08141d4": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_eab5f9c77ffe9lTGIpPn25XMgS",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
