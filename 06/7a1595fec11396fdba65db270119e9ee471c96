@@ -1,0 +1,30 @@
+"backlog/tasks/apt-23 - Stamp-a-contextual-new-command.md"
+  s_b1705fb8c46288::t_02962832b0b2bb 1-5,7-24,26-35
+  s_b1705fb8c46288::t_68de014a3fd2a4 6,25
+tests/test_stamp.py
+  s_b1705fb8c46288::t_9eaf910e71e730 28-30
+README.md
+  s_b1705fb8c46288::t_db3517a825b7ad 43
+CHANGELOG.md
+  s_b1705fb8c46288::t_21ed7cb4311e75 8-9
+template/.opencode/commands/new.md
+  s_b1705fb8c46288::t_a3179966c51955 1-21
+ARCHITECTURE.md
+  s_b1705fb8c46288::t_e46b32dba756ed 82-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "067a1595fec11396fdba65db270119e9ee471c96",
+  "prompts": {},
+  "sessions": {
+    "s_b1705fb8c46288": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86d17045ffe1HLPEq3DR0VSi1",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
