@@ -1,0 +1,25 @@
+agents.toml
+  s_f13951436959a2::t_8662ffcf3ab9d1 8-11
+"backlog/decisions/decision-1 - Shape-first-task-input-scaffold-over-deterministic-prose-tooling.md"
+  s_f13951436959a2::t_c32323b7584eb9 1-35
+"backlog/tasks/apt-22 - Reorganize-layer-fragments-per-tool-with-a-declared-merge-order.md"
+  s_f13951436959a2::t_f40442e9a6c408 11-22
+"backlog/tasks/apt-25 - Backlog-task-skill-task-creation-shape-and-AC-coverage.md"
+  s_f13951436959a2::t_f33bf7d5cb54a2 1-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8c5bd77daf53344af73d49a38c468aca9737f8eb",
+  "prompts": {},
+  "sessions": {
+    "s_f13951436959a2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86812484ffeRl28DsZkav36ER",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
