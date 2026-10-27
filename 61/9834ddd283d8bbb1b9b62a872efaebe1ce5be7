@@ -1,0 +1,20 @@
+"backlog/tasks/apt-25 - Backlog-task-skill-task-creation-shape-and-AC-coverage.md"
+  s_f13951436959a2::t_b22de998b19fb9 1-10,26-29,33-49
+  s_f13951436959a2::t_daacf5db6b9481 11-25,30-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "619834ddd283d8bbb1b9b62a872efaebe1ce5be7",
+  "prompts": {},
+  "sessions": {
+    "s_f13951436959a2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86812484ffeRl28DsZkav36ER",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
