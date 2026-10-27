@@ -1,0 +1,21 @@
+template/docs/agents/issue-tracker.md.jinja
+  s_f13951436959a2::t_8ad2383ce58bbe 4-5,11,13-17,19-26,41-43
+template/.agents/skills/backlog-workflow/SKILL.md.jinja
+  s_f13951436959a2::t_ac55ab86011669 17,23-24,37-38,41-43,49,74-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "70d6b29b9116c97e3645b628de05dc8650740248",
+  "prompts": {},
+  "sessions": {
+    "s_f13951436959a2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86812484ffeRl28DsZkav36ER",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
