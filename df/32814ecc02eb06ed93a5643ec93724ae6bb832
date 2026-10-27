@@ -1,0 +1,19 @@
+"backlog/tasks/apt-24 - Backlog-friendly-Matt-Pocock-workflow.md"
+  s_f13951436959a2::t_44f2128c4090fa 4,6,12-26,31-36,42,48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "df32814ecc02eb06ed93a5643ec93724ae6bb832",
+  "prompts": {},
+  "sessions": {
+    "s_f13951436959a2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86812484ffeRl28DsZkav36ER",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
