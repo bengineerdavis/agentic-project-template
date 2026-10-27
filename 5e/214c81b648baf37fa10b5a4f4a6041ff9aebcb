@@ -1,0 +1,57 @@
+CHANGELOG.md
+  s_f13951436959a2::t_34a333b76a3de9 13-15
+copier.yml
+  s_f13951436959a2::t_453b2d1577cc06 24-27
+template/.opencode/agents/review-deep.md.jinja
+  s_f13951436959a2::t_76bdecc5310b56 24-25
+template/agents.toml.jinja
+  s_f13951436959a2::t_411b708c9f00ad 13,18-19
+fragments/agents-md-backlog-section.md
+  s_f13951436959a2::t_a99572fc93f291 1-20
+spec.md
+  s_f13951436959a2::t_32ed4a13c7bcfd 453
+tests/test_stamp.py
+  s_f13951436959a2::t_dd8926e2350a09 233
+  s_f13951436959a2::t_c99d2eaf8fa9f4 227-232,234-263
+template/docs/task-workflow.md.jinja
+  s_f13951436959a2::t_71b67fc35a5e19 3,9,11-12
+  s_f13951436959a2::t_ecbd06d476a0d8 27-28
+src/agentic_project_template/stamp.py
+  s_f13951436959a2::t_97f0ed371bab8b 240-244
+  s_f13951436959a2::t_43a208015ed862 26,212-215
+  s_f13951436959a2::t_71e2b8391d7a02 13,16
+  s_f13951436959a2::t_6d75ecac5c88ca 146-191,246-251
+  s_f13951436959a2::t_62cce594ec3224 46-53,259-269,272-273
+  s_f13951436959a2::t_e3fec7d8990c32 118-145,204-205,208-210,216,218
+  s_f13951436959a2::t_609e6db87510e6 54
+fragments/agents-md-section.md
+  s_f13951436959a2::t_d9055441e5772d 17-18
+template/.agents/skills/review-findings/SKILL.md.jinja
+  s_f13951436959a2::t_3c776bcc48b36b 20-21
+template/.context/ai-rules.md.jinja
+  s_f13951436959a2::t_eb654460135278 14,17-19
+template/.agents/skills/backlog-workflow/SKILL.md.jinja
+  s_f13951436959a2::t_977e2a931c8396 77-78
+template/docs/agents/domain.md.jinja
+  s_f13951436959a2::t_cfee85770a5478 37-38
+template/docs/agents/issue-tracker.md.jinja
+  s_f13951436959a2::t_f893941b75b53a 57-58
+template/docs/agents/triage-labels.md.jinja
+  s_f13951436959a2::t_4c7b8ba11c06e8 18-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5e214c81b648baf37fa10b5a4f4a6041ff9aebcb",
+  "prompts": {},
+  "sessions": {
+    "s_f13951436959a2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86812484ffeRl28DsZkav36ER",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
