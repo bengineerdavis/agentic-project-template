@@ -1,0 +1,19 @@
+tests/test_stamp.py
+  s_f13951436959a2::t_f8d45df41c91cc 4-11,20-29,32,35-67,69-72,75-77,80-96,186-187,206-207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9e8edcf64619dc157c73066b881106f8bff52d3e",
+  "prompts": {},
+  "sessions": {
+    "s_f13951436959a2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86812484ffeRl28DsZkav36ER",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
