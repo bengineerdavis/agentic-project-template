@@ -1,0 +1,20 @@
+"backlog/decisions/decision-1 - Shape-first-task-input-scaffold-over-deterministic-prose-tooling.md"
+  s_f13951436959a2::t_800c40e6d30391 1-9,17-19,27-28
+  s_f13951436959a2::t_bb6513cffbbc69 10-16,20-26,29-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7186fa32b8c30beccf973b3f9802449e080dd5b9",
+  "prompts": {},
+  "sessions": {
+    "s_f13951436959a2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86812484ffeRl28DsZkav36ER",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
