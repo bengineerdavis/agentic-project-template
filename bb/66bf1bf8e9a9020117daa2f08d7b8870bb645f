@@ -1,0 +1,36 @@
+"backlog/tasks/apt-24 - Backlog-friendly-Matt-Pocock-workflow.md"
+  s_77d3b692985a60::t_3f1a4bc3056f35 4,6
+template/docs/agents/issue-tracker.md.jinja
+  s_77d3b692985a60::t_01f2eface6ed34 1-56
+template/docs/agents/triage-labels.md.jinja
+  s_77d3b692985a60::t_369ea4653e8d0c 1-17
+fragments/agents-md-section.md
+  s_77d3b692985a60::t_66856365025e40 21-41
+tests/test_stamp.py
+  s_77d3b692985a60::t_541d5f8171b0d4 29-33
+  s_77d3b692985a60::t_16cdf929fd9eac 42-43
+CHANGELOG.md
+  s_77d3b692985a60::t_278ed619aa9635 8-13
+template/docs/agents/domain.md.jinja
+  s_77d3b692985a60::t_7f8614dd6bf780 1-36
+template/agents.toml.jinja
+  s_77d3b692985a60::t_6972494efa5930 12-17
+template/.agents/skills/backlog-workflow/SKILL.md.jinja
+  s_77d3b692985a60::t_767a8f38e0b995 1-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bb66bf1bf8e9a9020117daa2f08d7b8870bb645f",
+  "prompts": {},
+  "sessions": {
+    "s_77d3b692985a60": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e8740494fffeKeLAPc4yoUweyC",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
