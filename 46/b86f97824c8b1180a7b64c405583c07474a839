@@ -1,0 +1,19 @@
+"backlog/tasks/apt-22 - Reorganize-layer-fragments-per-tool-with-a-declared-merge-order.md"
+  s_f13951436959a2::t_d0f7134af1772b 11-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "46b86f97824c8b1180a7b64c405583c07474a839",
+  "prompts": {},
+  "sessions": {
+    "s_f13951436959a2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86812484ffeRl28DsZkav36ER",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
