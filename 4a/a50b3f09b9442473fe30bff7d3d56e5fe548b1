@@ -1,0 +1,63 @@
+tests/test_stamp.py
+  s_4fe633425d5971::t_3f4f3448b54920 4-11,20-29,32,35-67,69-72,75-77,82-100,261-262,281-282,302-336
+  s_4fe633425d5971::t_1961936af7c5aa 337-338
+fragments/agents-md-backlog-section.md
+  s_4fe633425d5971::t_3f4f3448b54920 1-20
+template/agents.toml.jinja
+  s_4fe633425d5971::t_3f4f3448b54920 12-19
+copier.yml
+  s_4fe633425d5971::t_3f4f3448b54920 24-27
+template/docs/agents/domain.md.jinja
+  s_4fe633425d5971::t_3f4f3448b54920 1-38
+template/docs/agents/triage-labels.md.jinja
+  s_4fe633425d5971::t_3f4f3448b54920 1-19
+template/.context/ai-rules.md.jinja
+  s_4fe633425d5971::t_3f4f3448b54920 14,17-19
+template/.agents/skills/backlog-workflow/SKILL.md.jinja
+  s_4fe633425d5971::t_3f4f3448b54920 1-80
+template/docs/task-workflow.md.jinja
+  s_4fe633425d5971::t_3f4f3448b54920 3,9,11-12,27-28
+src/agentic_project_template/stamp.py
+  s_4fe633425d5971::t_3f4f3448b54920 13,16,26,46-54,137-208,284,292-293,295-299,301,319,324,332-342,345-346
+  s_c8b8a393bc5900::t_173320be903b59 228-229,232-233,242,270-271,273-276,280-283,285-289,291
+  s_c8b8a393bc5900::t_887a7c96135143 304,306-307,314-315,320-323
+  s_4fe633425d5971::t_488b6d1fe80b04 209-210
+template/.opencode/agents/review-deep.md.jinja
+  s_4fe633425d5971::t_3f4f3448b54920 24-25
+template/.agents/skills/review-findings/SKILL.md.jinja
+  s_4fe633425d5971::t_3f4f3448b54920 20-21
+template/docs/agents/issue-tracker.md.jinja
+  s_4fe633425d5971::t_3f4f3448b54920 1-62
+"backlog/tasks/apt-22 - Reorganize-layer-fragments-per-tool-with-a-declared-merge-order.md"
+  s_4fe633425d5971::t_3f4f3448b54920 4,6,39
+"backlog/tasks/apt-24 - Backlog-friendly-Matt-Pocock-workflow.md"
+  s_4fe633425d5971::t_3f4f3448b54920 4,6,18-23,25-26,31-36,42,48
+spec.md
+  s_4fe633425d5971::t_3f4f3448b54920 453
+CHANGELOG.md
+  s_4fe633425d5971::t_3f4f3448b54920 8-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4aa50b3f09b9442473fe30bff7d3d56e5fe548b1",
+  "prompts": {},
+  "sessions": {
+    "s_4fe633425d5971": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_eca352abdffecRhqZYkUTl8WW9",
+        "model": "z-ai/glm-5.3-flash"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    },
+    "s_c8b8a393bc5900": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ead7aec45ffeoSQ25buyOX6OWc",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
