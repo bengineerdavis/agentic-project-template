@@ -1,0 +1,24 @@
+"backlog/decisions/decision-2 - LSP-support-is-L0-pins-plus-per-agent-wiring-not-a-new-layer.md"
+  s_c8b8a393bc5900::t_82875d53d6550e 1-45
+ARCHITECTURE.md
+  s_c8b8a393bc5900::t_a7449f4e82ff2d 89-96
+  s_c8b8a393bc5900::t_9d5a24f42019f1 46-49
+spec.md
+  s_c8b8a393bc5900::t_37942baf818c31 193-215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "071f48314de24d27429bae482227017b9f424bc7",
+  "prompts": {},
+  "sessions": {
+    "s_c8b8a393bc5900": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ead7aec45ffeoSQ25buyOX6OWc",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
