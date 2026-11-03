@@ -1,0 +1,71 @@
+fragments/tools/alint/mise.toml
+  s_c83d13e08141d4::t_7c19803af00356 1-8
+tests/test_stamp.py
+  s_4fe633425d5971::t_c87bcbd0827f13 92-166
+fragments/tools/alint/prek.toml
+  s_c83d13e08141d4::t_525193c2e89bfa 1-19
+fragments/tools/consult-llm/gitignore.txt
+  s_c83d13e08141d4::t_cae276f66a1caa 1-4
+fragments/tools/dotagents/agents.md
+  s_c83d13e08141d4::t_bb2d069589cec8 1-3
+fragments/tools/dotagents/mise.toml
+  s_c83d13e08141d4::t_f4ad67151b43b2 1-13
+fragments/tools/prek/mise.toml
+  s_c83d13e08141d4::t_e66abd504f3e0b 1-5
+fragments/tools/worktrunk/mise.toml
+  s_c83d13e08141d4::t_4f0d1d17d47182 1-6
+fragments/tools/roborev/mise.toml
+  s_c83d13e08141d4::t_4eec48c9232b25 1-17
+fragments/tools/tombi/prek.toml
+  s_c83d13e08141d4::t_8eebf4627e9fd3 1-12
+fragments/tools/tombi/mise.toml
+  s_c83d13e08141d4::t_f9e3976c8ae183 1-5
+fragments/agents-md-section.md
+  s_4fe633425d5971::t_c87bcbd0827f13 9-12
+fragments/tools/opencode/mise.toml
+  s_c83d13e08141d4::t_e70f736d7951f6 1-35
+fragments/tools/mise/gitignore.txt
+  s_c83d13e08141d4::t_e79a5abd11c080 1-3
+fragments/tools/backlog-py/agents.md
+  s_c83d13e08141d4::t_a82c97b3fbc6ae 1-2
+fragments/tools/worktrunk/agents.md
+  s_c83d13e08141d4::t_339520962f6d2b 1-2
+fragments/tools/roborev/gitignore.txt
+  s_c83d13e08141d4::t_f96f850e496e9d 1
+fragments/tools/opencode/agents.md
+  s_c83d13e08141d4::t_9c7ace49b05e2c 1-2
+fragments/mise-layer.toml
+  s_4fe633425d5971::t_c87bcbd0827f13 5-9
+fragments/tools/dotagents/gitignore.txt
+  s_c83d13e08141d4::t_572ca404ea83c5 1-3
+fragments/tools/backlog-py/mise.toml
+  s_c83d13e08141d4::t_6ff54113df54ef 1-17
+fragments/tools/roborev/agents.md
+  s_c83d13e08141d4::t_1dc4993e27ab81 1-3
+src/agentic_project_template/stamp.py
+  s_4fe633425d5971::t_c87bcbd0827f13 106-124,131-135,142-186,189,191,194-198,200-206
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1929fe3008b8463f1ea8b48cb02b904aca4eaf49",
+  "prompts": {},
+  "sessions": {
+    "s_4fe633425d5971": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_eca352abdffecRhqZYkUTl8WW9",
+        "model": "z-ai/glm-5.3-flash"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    },
+    "s_c83d13e08141d4": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_eab5f9c77ffe9lTGIpPn25XMgS",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
