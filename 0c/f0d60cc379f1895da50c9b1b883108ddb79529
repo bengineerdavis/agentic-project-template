@@ -1,0 +1,30 @@
+fragments/tools/opencode/agents.md
+  s_c8b8a393bc5900::t_7744e653d1a690 3-5
+fragments/mise-layer.toml
+  s_c8b8a393bc5900::t_4d12ce6836dc3e 24
+tests/test_stamp.py
+  s_c8b8a393bc5900::t_3ce91a9b8f54ed 81-99
+  s_c8b8a393bc5900::t_af8ef6bc754114 62-80,100-134
+fragments/tools/pyright/mise.toml
+  s_c8b8a393bc5900::t_5d5311a8213787 1-12
+src/agentic_project_template/stamp.py
+  s_c8b8a393bc5900::t_1a73a3da6145e1 126
+template/.opencode/opencode.json.jinja
+  s_c8b8a393bc5900::t_2b7f0d9ac4e612 6-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0cf0d60cc379f1895da50c9b1b883108ddb79529",
+  "prompts": {},
+  "sessions": {
+    "s_c8b8a393bc5900": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ead7aec45ffeoSQ25buyOX6OWc",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
