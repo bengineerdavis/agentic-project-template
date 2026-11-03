@@ -1,0 +1,19 @@
+fragments/tools/opencode/agents.md
+  s_c8b8a393bc5900::t_e04e2bd1a5c33d 3-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e96ea9703dba99f1c2403b71ec3e46f0db62d7e4",
+  "prompts": {},
+  "sessions": {
+    "s_c8b8a393bc5900": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ead7aec45ffeoSQ25buyOX6OWc",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
