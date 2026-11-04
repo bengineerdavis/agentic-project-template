@@ -1,0 +1,27 @@
+"backlog/tasks/apt-26 - Stamp-roborev-wiring-into-projects.md"
+  s_c83d13e08141d4::t_9d3e4b43030912 11,13-24
+  s_c83d13e08141d4::t_4ac651caf28ba4 1-10,12,25-28,32-48
+  s_c83d13e08141d4::t_21a00bd9de9c87 29-31
+.lore.md
+  s_c83d13e08141d4::t_7336cb9338f680 13-15,25,32-34,36-42,48,53-55,60,63-66,69,80-82,100-102,104,120-121,123-124,129-143,148-154
+"backlog/tasks/apt-27 - Re-validate-opencode-lsp-stanza-when-V2-restores-LSP-runtime.md"
+  s_c83d13e08141d4::t_f803e00536747e 1-10,12,23-26,28-44
+  s_c83d13e08141d4::t_df10ae13a818e9 27
+  s_c83d13e08141d4::t_7dca06bbe5f627 11,13-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a7e2262165f9d7890fd89ae5b9cf4ebc62e8237c",
+  "prompts": {},
+  "sessions": {
+    "s_c83d13e08141d4": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_eab5f9c77ffe9lTGIpPn25XMgS",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
