@@ -1,0 +1,23 @@
+src/agentic_project_template/merge.py
+  s_c83d13e08141d4::t_6dbc60400a03dc 164-166
+fragments/mise-layer.toml
+  s_c83d13e08141d4::t_05b0e041b5a27f 28,30,34-38
+fragments/tools/opencode/agents.md
+  s_c83d13e08141d4::t_5c9195551128ba 6-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "02a01911080a5dc739fef08d9464b8ae766d874b",
+  "prompts": {},
+  "sessions": {
+    "s_c83d13e08141d4": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_eab5f9c77ffe9lTGIpPn25XMgS",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
