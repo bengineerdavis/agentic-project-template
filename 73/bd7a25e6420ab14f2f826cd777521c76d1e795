@@ -1,0 +1,23 @@
+tests/test_merge.py
+  s_c83d13e08141d4::t_af5101e4ce44b6 136
+  s_c83d13e08141d4::t_5d97ec5b3d45ec 86-135,137-148
+src/agentic_project_template/merge.py
+  s_c83d13e08141d4::t_1989ed2dfe0329 95-112,130-152,158-279
+  s_c83d13e08141d4::t_ef9fdc0af36150 280-281
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "73bd7a25e6420ab14f2f826cd777521c76d1e795",
+  "prompts": {},
+  "sessions": {
+    "s_c83d13e08141d4": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_eab5f9c77ffe9lTGIpPn25XMgS",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
