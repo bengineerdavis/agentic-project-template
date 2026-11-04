@@ -1,0 +1,21 @@
+"backlog/tasks/apt-28 - Lore-onboarding-stamped-long-term-knowledge-registration.md"
+  s_f13951436959a2::t_debcad79814e5d 1-19,26-42
+  s_f13951436959a2::t_2e6ec01ef44677 20-25
+  s_f13951436959a2::t_93011cff6ed124 43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "892c2b9ef934c43d81787112ff3c2689e8fbaf36",
+  "prompts": {},
+  "sessions": {
+    "s_f13951436959a2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86812484ffeRl28DsZkav36ER",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
