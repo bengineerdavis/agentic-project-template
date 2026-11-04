@@ -1,0 +1,32 @@
+"backlog/tasks/apt-30 - Guard-against-copier-dirty-template-WIP-stamps.md"
+  s_c83d13e08141d4::t_067afdd700ac90 11,13-20
+  s_c83d13e08141d4::t_dcb1a4b8b6643d 1-10,12,21-24,26-42
+  s_c83d13e08141d4::t_a3822e61d9231f 25
+"backlog/tasks/apt-29 - Add-CI-workflow-pytest-stamp-matrix.md"
+  s_c83d13e08141d4::t_742dde7c97b30f 11,13-21
+  s_c83d13e08141d4::t_22aef5e8887bde 1-10,12,22-25,27-43
+  s_c83d13e08141d4::t_ca6191c606e297 26
+"backlog/tasks/apt-31 - Commit-wrapper-retry-once-after-formatter-restage.md"
+  s_c83d13e08141d4::t_dcb1a4b8b6643d 1-10,12,21-24,26-42
+  s_c83d13e08141d4::t_1b81c2b8cb3147 11,13-20
+  s_c83d13e08141d4::t_55b17205c459e0 25
+CODING_STANDARDS.md
+  s_c83d13e08141d4::t_bcc1d110c492d8 1-13,15-18
+  s_c83d13e08141d4::t_20fd758061ff73 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6a298fba79719ecec2928e0dd8a6609123408a76",
+  "prompts": {},
+  "sessions": {
+    "s_c83d13e08141d4": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_eab5f9c77ffe9lTGIpPn25XMgS",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
