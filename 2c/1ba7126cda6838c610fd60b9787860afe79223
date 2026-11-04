@@ -1,0 +1,23 @@
+src/agentic_project_template/stamp.py
+  s_f13951436959a2::t_32852fb756c1ca 139-140
+  s_f13951436959a2::t_e1ab894d370da1 220-222,274-319
+  s_f13951436959a2::t_1e6ba225eb44d9 320-321
+tests/test_stamp.py
+  s_f13951436959a2::t_dded2827b6b3d6 444-447,456
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2c1ba7126cda6838c610fd60b9787860afe79223",
+  "prompts": {},
+  "sessions": {
+    "s_f13951436959a2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86812484ffeRl28DsZkav36ER",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
