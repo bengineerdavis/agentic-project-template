@@ -1,0 +1,19 @@
+"backlog/tasks/apt-29 - Add-CI-workflow-pytest-stamp-matrix.md"
+  s_f13951436959a2::t_728563afadc080 4,6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cd007aadc0afc08a15b0522068d6af6efc555d01",
+  "prompts": {},
+  "sessions": {
+    "s_f13951436959a2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86812484ffeRl28DsZkav36ER",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
