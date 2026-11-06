@@ -1,0 +1,29 @@
+fragments/tools/worktrunk/prek.toml
+  s_64c37cc93e90b2::t_10a7f86f88b1c1 1-22
+tests/test_worktree_guard.py
+  s_64c37cc93e90b2::t_0968c0c92dbde0 1-139
+  s_64c37cc93e90b2::t_7a78d0200d1b65 140-141
+"backlog/tasks/apt-32 - Enforce-the-worktree-rule-at-commit-time-not-just-in-prose.md"
+  s_64c37cc93e90b2::t_9a6e725622e243 52
+  s_64c37cc93e90b2::t_f580784e6e8d84 1-51,53-58
+template/scripts/check-worktree.sh
+  s_64c37cc93e90b2::t_fd1cf1156e5160 1-84
+tests/test_stamp.py
+  s_64c37cc93e90b2::t_ff8834782be969 274-281
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f0b6e61d0c5e67145072c2c109a3fd4a8a81c581",
+  "prompts": {},
+  "sessions": {
+    "s_64c37cc93e90b2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e810fe670ffeuSppN8tjc9c1Zf",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
