@@ -1,0 +1,19 @@
+"backlog/tasks/apt-23 - Stamp-a-contextual-new-command.md"
+  s_b1705fb8c46288::t_431858f786fe7f 4,6,17-19,26,31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "84ae6f41551e4dd5b8140308b1a29e5f57238f90",
+  "prompts": {},
+  "sessions": {
+    "s_b1705fb8c46288": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86d17045ffe1HLPEq3DR0VSi1",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
