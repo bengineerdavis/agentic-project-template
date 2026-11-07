@@ -1,0 +1,23 @@
+.scratch/wayfinder-template-stack/map.md
+  s_401c869961d88d::t_497d80d941d6c2 119-120
+  s_401c869961d88d::t_942c37e2a48f04 109
+.scratch/wayfinder-template-stack/t2-standards-composition.md
+  s_401c869961d88d::t_d03b2e8be69f68 4
+  s_401c869961d88d::t_9fe073b4667398 223-249
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d0f075f9a5107400be8c64b14bebf5d2e9e7a4c5",
+  "prompts": {},
+  "sessions": {
+    "s_401c869961d88d": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e4d772e49ffeDJCAiCtauR4IL7",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
