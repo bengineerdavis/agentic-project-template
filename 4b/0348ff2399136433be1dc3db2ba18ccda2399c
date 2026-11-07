@@ -1,0 +1,36 @@
+src/agentic_project_template/merge.py
+  s_401c869961d88d::t_8f044b280ca806 351-360,362,364-388
+  s_401c869961d88d::t_7df7ecca0facb2 25-49,51,53-94
+  s_401c869961d88d::t_c64e27b21410e6 50,52
+tests/test_layered_markers.py
+  s_401c869961d88d::t_23d243c7a43b87 126-137,139-146
+  s_401c869961d88d::t_6cd731e9a12e0a 138
+  s_401c869961d88d::t_5db273c4cd2826 1-125,147-164
+fragments/coding-standards-base.md
+  s_401c869961d88d::t_6436e3a0585316 1-12
+tests/test_stamp.py
+  s_401c869961d88d::t_4a9ec11885ec7d 151
+  s_401c869961d88d::t_274058d16cb7fd 198
+  s_401c869961d88d::t_57e1aecfa9e27f 329-330
+src/agentic_project_template/stamp.py
+  s_401c869961d88d::t_9ef3a01fe94c16 267-279
+  s_401c869961d88d::t_9835b3af0a9ba3 289-299
+.scratch/wayfinder-template-stack/t2-standards-composition.md
+  s_401c869961d88d::t_9d220f9b00a336 134-177
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4b0348ff2399136433be1dc3db2ba18ccda2399c",
+  "prompts": {},
+  "sessions": {
+    "s_401c869961d88d": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e4d772e49ffeDJCAiCtauR4IL7",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
