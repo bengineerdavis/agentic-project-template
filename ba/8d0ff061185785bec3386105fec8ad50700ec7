@@ -1,0 +1,22 @@
+template/scripts/check-worktree.sh
+  s_64c37cc93e90b2::t_9f4ef5b40ede5a 139-148,150,152-153,160-162,164,166-167
+  s_64c37cc93e90b2::t_8eef292fc586c0 56-60,65-70,72-76
+tests/test_worktree_guard.py
+  s_64c37cc93e90b2::t_ecd3787a7f8e03 235-260
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ba8d0ff061185785bec3386105fec8ad50700ec7",
+  "prompts": {},
+  "sessions": {
+    "s_64c37cc93e90b2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e810fe670ffeuSppN8tjc9c1Zf",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
