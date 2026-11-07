@@ -1,0 +1,19 @@
+.scratch/wayfinder-template-stack/t8-project-type-taxonomy.md
+  s_64c37cc93e90b2::t_c59ec853b1fccd 51-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a062e1f25dc9e606b0cf6123bb695d46d4f50fa1",
+  "prompts": {},
+  "sessions": {
+    "s_64c37cc93e90b2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e810fe670ffeuSppN8tjc9c1Zf",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
