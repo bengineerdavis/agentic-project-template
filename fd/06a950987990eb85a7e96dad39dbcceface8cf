@@ -1,0 +1,20 @@
+fragments/tools/worktrunk/agents.md
+  s_64c37cc93e90b2::t_ec6b1b54dc676b 3-4
+  s_64c37cc93e90b2::t_e1ae03fce3c441 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fd06a950987990eb85a7e96dad39dbcceface8cf",
+  "prompts": {},
+  "sessions": {
+    "s_64c37cc93e90b2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e810fe670ffeuSppN8tjc9c1Zf",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
