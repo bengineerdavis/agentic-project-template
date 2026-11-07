@@ -1,0 +1,32 @@
+template/docs/experiments.md.jinja
+  s_f13951436959a2::t_7cdd4e02b98121 13-29
+template/.context/ai-rules.md.jinja
+  s_d43fa180fbec40::t_58e0e3524e4e8d 40-52
+  s_f13951436959a2::t_7cdd4e02b98121 54-60
+tests/test_stamp.py
+  s_f13951436959a2::t_7cdd4e02b98121 429-465
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fea51778026bef7648c311a25d44fb7472724995",
+  "prompts": {},
+  "sessions": {
+    "s_d43fa180fbec40": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86d2a359ffeTTr9eD7V44nQyG",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    },
+    "s_f13951436959a2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86812484ffeRl28DsZkav36ER",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
