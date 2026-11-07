@@ -1,0 +1,20 @@
+tests/test_stamp.py
+  s_64c37cc93e90b2::t_c54301ed54f8f1 1
+  s_64c37cc93e90b2::t_296b2bedb81a34 58-74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "aacd41735a76325222063db991a8210f2e312572",
+  "prompts": {},
+  "sessions": {
+    "s_64c37cc93e90b2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e810fe670ffeuSppN8tjc9c1Zf",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
