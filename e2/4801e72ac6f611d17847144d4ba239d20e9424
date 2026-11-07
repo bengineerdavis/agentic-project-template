@@ -1,0 +1,35 @@
+.scratch/wayfinder-template-stack/t10-agnostic-base.md
+  s_401c869961d88d::t_051f8208073c82 1-60
+.scratch/wayfinder-template-stack/HANDOFF.md
+  s_401c869961d88d::t_0b6b5180ec278e 41,45-50
+  s_401c869961d88d::t_b640b1dfa89de4 120-129
+  s_401c869961d88d::t_03729938481763 51
+.scratch/wayfinder-template-stack/map.md
+  s_401c869961d88d::t_099f1478a81c67 78-81
+  s_401c869961d88d::t_48fb1bccc8254b 117
+  s_401c869961d88d::t_b2c17bb34f9f0d 109
+.scratch/wayfinder-template-stack/t3-ownership-split.md
+  s_401c869961d88d::t_7799212ef5025b 185-198
+.scratch/wayfinder-template-stack/t2-standards-composition.md
+  s_401c869961d88d::t_05a0c23a4deddd 54-133
+  s_401c869961d88d::t_e552abd9aa75ec 53,134-178
+  s_401c869961d88d::t_d070f79eb85dc4 4
+.context/glossary.md
+  s_401c869961d88d::t_284104203f873f 9-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e24801e72ac6f611d17847144d4ba239d20e9424",
+  "prompts": {},
+  "sessions": {
+    "s_401c869961d88d": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e4d772e49ffeDJCAiCtauR4IL7",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
