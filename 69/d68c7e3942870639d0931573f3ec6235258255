@@ -1,0 +1,28 @@
+"backlog/tasks/apt-38 - roborev-hooks-capture-as-a-stampable-skill.md"
+  s_f13951436959a2::t_70b60c9aababca 25
+  s_f13951436959a2::t_476ef71182d645 4,6
+"backlog/tasks/apt-39 - Tombi-performance-investigation.md"
+  s_f13951436959a2::t_476ef71182d645 4,6
+"backlog/tasks/apt-36 - Mise-driven-CI-CD-research-rollout.md"
+  s_f13951436959a2::t_476ef71182d645 4,8
+"backlog/tasks/apt-37 - python-project-template-adopt-ruff-template-update-merge.md"
+  s_f13951436959a2::t_70b60c9aababca 8,26
+"backlog/tasks/apt-34 - Standardize-dev-Python-on-3.14-latest-bugfix.md"
+  s_f13951436959a2::t_70b60c9aababca 6,24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "69d68c7e3942870639d0931573f3ec6235258255",
+  "prompts": {},
+  "sessions": {
+    "s_f13951436959a2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86812484ffeRl28DsZkav36ER",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
