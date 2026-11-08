@@ -1,0 +1,21 @@
+docs/research/tombi-performance.md
+  s_f13951436959a2::t_6128a9bef5fa70 1-58
+"backlog/tasks/apt-39 - Tombi-performance-investigation.md"
+  s_f13951436959a2::t_463a32fe5be073 6,25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "610eff139a34ec4cd096d33839e1f884f35740f3",
+  "prompts": {},
+  "sessions": {
+    "s_f13951436959a2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86812484ffeRl28DsZkav36ER",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
