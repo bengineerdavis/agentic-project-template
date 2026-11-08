@@ -1,0 +1,31 @@
+.scratch/wayfinder-template-stack/t8-project-type-taxonomy.md
+  s_401c869961d88d::t_4055dd971d48cb 25-29
+  s_d43fa180fbec40::t_651fa1125a12d2 4-24,30-104,167-168
+  s_401c869961d88d::t_8fbdd8c9d55244 169-182
+.scratch/wayfinder-template-stack/prototype/answer-staleness.html
+  s_d43fa180fbec40::t_b81db1b20b88e8 1-374
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fac14f5c202e363ec91d9b68e8dd646e7dce95d4",
+  "prompts": {},
+  "sessions": {
+    "s_401c869961d88d": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e4d772e49ffeDJCAiCtauR4IL7",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    },
+    "s_d43fa180fbec40": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86d2a359ffeTTr9eD7V44nQyG",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
