@@ -1,0 +1,19 @@
+.context/ai-rules.md
+  s_f13951436959a2::t_f8c8fa12e856e8 38-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1cada21b2c3434483885c1927eed8a2ea5a7d65a",
+  "prompts": {},
+  "sessions": {
+    "s_f13951436959a2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86812484ffeRl28DsZkav36ER",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
