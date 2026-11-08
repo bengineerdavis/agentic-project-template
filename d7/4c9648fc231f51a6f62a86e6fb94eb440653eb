@@ -1,0 +1,24 @@
+"backlog/tasks/apt-26 - Stamp-roborev-wiring-into-projects.md"
+  s_f13951436959a2::t_eb6c69ceebcd50 6,38
+"backlog/tasks/apt-36 - Mise-driven-CI-CD-research-rollout.md"
+  s_f13951436959a2::t_6e7f5f0de743a2 8,28
+"backlog/tasks/apt-38 - roborev-hooks-capture-as-a-stampable-skill.md"
+  s_f13951436959a2::t_3ca38355b8f3e7 6,25
+  s_f13951436959a2::t_e461471abd6653 26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d74c9648fc231f51a6f62a86e6fb94eb440653eb",
+  "prompts": {},
+  "sessions": {
+    "s_f13951436959a2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86812484ffeRl28DsZkav36ER",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
