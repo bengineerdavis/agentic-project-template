@@ -1,0 +1,21 @@
+docs/research/mise-ci-cd.md
+  s_f13951436959a2::t_af996741dbdf6b 1-75
+"backlog/tasks/apt-36 - Mise-driven-CI-CD-research-rollout.md"
+  s_f13951436959a2::t_c8dbed258ced63 8,27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0fd1a2799dd8899aef3c2afc1c0ad282871fc75c",
+  "prompts": {},
+  "sessions": {
+    "s_f13951436959a2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86812484ffeRl28DsZkav36ER",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
