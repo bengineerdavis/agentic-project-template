@@ -1,0 +1,21 @@
+docs/research/roborev-hooks.md
+  s_f13951436959a2::t_b8d087541ca737 1-78
+"backlog/tasks/apt-38 - roborev-hooks-capture-as-a-stampable-skill.md"
+  s_f13951436959a2::t_15fefc4eff74aa 6,25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "91acfbc1eabfb1a3bf7001c8761e1c7755f6cff2",
+  "prompts": {},
+  "sessions": {
+    "s_f13951436959a2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86812484ffeRl28DsZkav36ER",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
