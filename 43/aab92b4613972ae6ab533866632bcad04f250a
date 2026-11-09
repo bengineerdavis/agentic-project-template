@@ -1,0 +1,19 @@
+"backlog/tasks/apt-34 - Standardize-dev-Python-on-3.14-latest-bugfix.md"
+  s_f13951436959a2::t_1347c381f618c7 4,6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "43aab92b4613972ae6ab533866632bcad04f250a",
+  "prompts": {},
+  "sessions": {
+    "s_f13951436959a2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86812484ffeRl28DsZkav36ER",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
