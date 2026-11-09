@@ -1,0 +1,21 @@
+.python-version
+  s_f13951436959a2::t_301a094f1ca051 1
+mise.toml
+  s_f13951436959a2::t_1e8a05d0047cc8 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "95da6da9c6290d8248c09df7ec7bff743256a22c",
+  "prompts": {},
+  "sessions": {
+    "s_f13951436959a2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e86812484ffeRl28DsZkav36ER",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
