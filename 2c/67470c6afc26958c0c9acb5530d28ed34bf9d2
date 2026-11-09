@@ -1,0 +1,20 @@
+tests/test_wt_owners.py
+  s_64c37cc93e90b2::t_99b44d785381f9 108-160
+  s_64c37cc93e90b2::t_d20ebc833454c9 535-575
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2c67470c6afc26958c0c9acb5530d28ed34bf9d2",
+  "prompts": {},
+  "sessions": {
+    "s_64c37cc93e90b2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e810fe670ffeuSppN8tjc9c1Zf",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
