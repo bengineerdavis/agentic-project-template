@@ -87,16 +87,14 @@ and a removal plan — with nothing left to decide before ticketing.
   constraint but beyond this map — graduates into its own effort once the
   operation contract (T6) is stable. Fog records the dependency, not the
   design.
-- **The layer is not usable through copier alone** (found 2026-11-08 while
-  settling T8's provenance question). `copier update` looks for
-  `.copier-answers.yml` but the layer writes `.agentic-answers.yml`, so a bare
-  `copier update` refuses; and `copier.yml` declares no `_tasks`, so a bare
-  `copier copy` renders the template files but never applies the fragments —
-  no `mise.toml`, `prek.toml`, `AGENTS.md`, or `backlog/`. Today the CLI is the
-  only supported entry point. Whether that stays true is a separate question
-  from the composition design T7/T10 cover: making the layer pure-copier-
-  capable needs `_tasks` hooks plus a first-render path. Not scheduled; recorded
-  so the assumption "copier can drive this on its own" is not made silently.
+- **The layer is usable through copier alone** (found 2026-11-08, chartered
+  2026-11-09 as T11). Supersedes the earlier framing of this fog item, which
+  said pure-copier needed "`_tasks` hooks plus a first-render path" — testing
+  showed `_tasks` do not cover the update path. The real question is a
+  boundary rule: copier owns stamping, the CLI is a client of that boundary,
+  and a bare `copier copy` of the layer must produce a coherent project rather
+  than a partial one missing `mise.toml`, `prek.toml`, `AGENTS.md`, and
+  `backlog/`. What must move into `template/` to get there is T11's question.
 
 ## Out of scope
 
@@ -125,6 +123,8 @@ and a removal plan — with nothing left to decide before ticketing.
 | [T8 — Project-type taxonomy: which axes exist, who asks them, and what acts on them](t8-project-type-taxonomy.md) | grilling | T3 | OPEN — frontier |
 | [T9 — License guidance: a choosealicense-style surface for the licensing decision](t9-license-guidance.md) | grilling | T3 | OPEN — frontier |
 | [T10 — The agnostic base: build the noun python is standing in for](t10-agnostic-base.md) | grilling → build | T7, T8 | OPEN (blocked) |
+| [T11 — Copier boundary discipline: the layer's template should stand without the CLI](t11-copier-boundary-discipline.md) | grilling | — | OPEN — frontier |
 
-**Frontier:** T5, T6, T8, T9. (T2 resolved 2026-11-07; T4 unblocked from T2,
-still waiting on T7.)
+**Frontier:** T5, T6, T8, T9, T11. (T2 resolved 2026-11-07; T4 unblocked from
+T2, still waiting on T7. T11 chartered 2026-11-09 from the maintainer's
+copier-boundary position — it does not block T8, and T8 does not block it.)
