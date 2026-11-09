@@ -1,0 +1,25 @@
+template/scripts/wt-owners.sh
+  s_64c37cc93e90b2::t_e5f376f4c23392 136-140
+  s_64c37cc93e90b2::t_9c4981dcd63ed0 141,223-241,243,248-249,254,264-272,274-275,278-305,307-308
+  s_64c37cc93e90b2::t_b14ace6eef0225 104-127,130,134-135
+  s_64c37cc93e90b2::t_26027bbb258a0f 165,171,182,306
+tests/test_wt_owners.py
+  s_64c37cc93e90b2::t_a85ef59c2437e1 36-39
+  s_64c37cc93e90b2::t_9861f0521ebace 343-481
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "55bab5624216a96edad6af67f42d43178a65686a",
+  "prompts": {},
+  "sessions": {
+    "s_64c37cc93e90b2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e810fe670ffeuSppN8tjc9c1Zf",
+        "model": "unknown"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
