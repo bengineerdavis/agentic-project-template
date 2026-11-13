@@ -5,6 +5,7 @@ status: To Do
 created_date: 2026-11-06 10:30
 labels:
 - enforcement
+updated_date: 2026-11-13 16:45
 ---
 
 ## Description
@@ -49,7 +50,7 @@ which is what keeps the guard from ever blocking the maintainer.
 ## Implementation Notes
 
 <!-- SECTION:IMPLEMENTATION_NOTES:BEGIN -->
-
+RE-SCOPE (2026-11-10 retro, maintainer direction): tools over repo patches. The emphasis moves to WORKTRUNK'S NATIVE GUARANTEES first, in-repo guard only where wt cannot cover — concurrency belongs in tools, not repository enforcement. Concretely: prefer wt merge (pre-merge hook gate) over hand gh pr merge; shell integration (wt config shell install) as one-time user setup; wt list --full for CI status per branch. The check-worktree.sh guard stays as the fallback layer only for cases wt does not cover (e.g. agents not launched via wt). Motivating evidence for in-repo patch fatigue: 2026-11-10 incident — task-note edit ran inside the apt-34 worktree but its commit landed on main (34ff66a), message/diff mismatch; wt merge's structured flow would have caught it.
 <!-- SECTION:IMPLEMENTATION_NOTES:END -->
 
 ## Definition of Done
