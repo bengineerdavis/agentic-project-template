@@ -1,0 +1,46 @@
+---
+id: APT-59
+title: Verify a PR head updated by the branch sync
+status: To Do
+created_date: 2026-12-17 04:23
+---
+
+## Description
+
+<!-- SECTION:DESCRIPTION:BEGIN -->
+Why: branch-sync updates behind PRs through `PUT /pulls/{n}/update-branch` with the repository `GITHUB_TOKEN`. GitHub suppresses workflow runs for events that token creates, so the merge commit the sync pushes to a PR head starts no CI run, and the PR keeps the check belonging to the previous head. On 2026-12-12 that let PR #203 in bengineerdavis/dotfiles merge after the sync had updated its branch with a duplicated task id: main's DOT-406 and the branch's DOT-406 both landed, `tests/backlog` went red on main (`Duplicate task id DOT-406`), and the duplicate was renumbered to DOT-418 in 759388ffa.
+
+Ship:
+
+- Verification of the head the sync produces: the task-store integrity check runs against the updated head, or the sync declines the update when it cannot be verified.
+- Stamped guidance that the merge gate reads checks for the current head SHA, naming the 2026-12-12 duplicate-id case as the failure it prevents.
+
+Constraints:
+
+- Clean merges only: no rebase, no force-push, no PR code execution (APT-32 boundary).
+- A synced PR must stay cheap to keep current; the fix may not replace a clean merge with a manual loop.
+- The change lands with APT-32's branch-sync work (PR #4): `template/.github/workflows/branch-sync.yml`, `template/scripts/sync-pr-branches.py`, `template/docs/branch-sync.md.jinja`, and their tests.
+<!-- SECTION:DESCRIPTION:END -->
+
+## Acceptance Criteria
+<!-- AC:BEGIN -->
+- [ ] #1 A PR head updated by the sync carries its own check result, or the sync declines to update that PR.
+- [ ] #2 The check fails on a tree holding two task files with one id and passes on unique ids, seen failing before the fix.
+- [ ] #3 Stamped guidance names the stale-head failure and the 2026-12-12 DOT-406 case.
+<!-- AC:END -->
+
+## Implementation Notes
+
+<!-- SECTION:IMPLEMENTATION_NOTES:BEGIN -->
+
+<!-- SECTION:IMPLEMENTATION_NOTES:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+
+<!-- SECTION:FINAL_SUMMARY:END -->
+
+## Definition of Done
+<!-- DOD:BEGIN -->
+<!-- DOD:END -->
