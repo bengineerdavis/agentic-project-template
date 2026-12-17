@@ -3,7 +3,7 @@ id: APT-59
 title: Verify a PR head updated by the branch sync
 status: To Do
 created_date: 2026-12-17 04:23
-updated_date: 2026-12-17 05:00
+updated_date: 2026-12-17 05:25
 ---
 
 ## Description
@@ -34,6 +34,7 @@ Constraints:
 
 <!-- SECTION:IMPLEMENTATION_NOTES:BEGIN -->
 Background from dotfiles (DOT-434): local stopgap PR #217, commit `3990bdee`. `scripts/sync-pr-branches.py` waits for the updated head after `update-branch` (202 Accepted) and dispatches `tests.yml` via `workflow_dispatch` with `inputs.base`; `tests.yml` accepts `workflow_dispatch` with that input; `branch-sync.yml` gains `actions: write`. This task supersedes that patch when the template ships the fix.
+Measured after the stopgap merged in dotfiles (2026-12-17, `c74f876af`): the sync dispatched Tests via workflow_dispatch for 9 PRs; #216's run completed success on the updated head `41b7dc8e`. The check run exists on the commit API but does not appear in the PR statusCheckRollup / gh pr checks (empty on #216, #209, #208, #207). A template fix should also surface the result on the PR — for example a credential other than GITHUB_TOKEN so the pull_request synchronize run auto-executes, or an explicit commit status.
 <!-- SECTION:IMPLEMENTATION_NOTES:END -->
 
 ## Final Summary
