@@ -3,13 +3,13 @@ id: APT-59
 title: Verify a PR head updated by the branch sync
 status: To Do
 created_date: 2026-12-17 04:23
-updated_date: 2026-12-17 04:50
+updated_date: 2026-12-17 05:00
 ---
 
 ## Description
 
 <!-- SECTION:DESCRIPTION:BEGIN -->
-Why: branch-sync updates behind PRs through `PUT /pulls/{n}/update-branch` with the repository `GITHUB_TOKEN`. GitHub suppresses workflow runs for events that token creates, so the merge commit the sync pushes to a PR head starts no CI run, and the PR keeps the check belonging to the previous head. On 2026-12-12 that let PR #203 in bengineerdavis/dotfiles merge after the sync had updated its branch with a duplicated task id: main's DOT-406 and the branch's DOT-406 both landed, `tests/backlog` went red on main (`Duplicate task id DOT-406`), and the duplicate was renumbered to DOT-418 in 759388ffa.
+Why: branch-sync updates behind PRs through `PUT /pulls/{n}/update-branch` with the repository `GITHUB_TOKEN`. GitHub does not create new workflow runs for events the token raises; the one that appears is a pull_request synchronize run in approval-required state, which executes no job until a writer approves it. So the merge commit the sync pushes to a PR head gets no executed CI (dotfiles PR #203 head 256ddc6da: run 48994547750, zero jobs), and the PR keeps the check belonging to the previous head. On 2026-12-12 that let PR #203 in bengineerdavis/dotfiles merge after the sync had updated its branch with a duplicated task id: main's DOT-406 and the branch's DOT-406 both landed, `tests/backlog` went red on main (`Duplicate task id DOT-406`), and the duplicate was renumbered to DOT-418 in 759388ffa.
 
 Ship:
 
