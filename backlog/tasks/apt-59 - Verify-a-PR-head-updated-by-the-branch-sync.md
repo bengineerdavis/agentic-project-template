@@ -3,6 +3,7 @@ id: APT-59
 title: Verify a PR head updated by the branch sync
 status: To Do
 created_date: 2026-12-17 04:23
+updated_date: 2026-12-17 04:50
 ---
 
 ## Description
@@ -32,7 +33,7 @@ Constraints:
 ## Implementation Notes
 
 <!-- SECTION:IMPLEMENTATION_NOTES:BEGIN -->
-
+Background from dotfiles (DOT-434): local stopgap PR #217, commit `3990bdee`. `scripts/sync-pr-branches.py` waits for the updated head after `update-branch` (202 Accepted) and dispatches `tests.yml` via `workflow_dispatch` with `inputs.base`; `tests.yml` accepts `workflow_dispatch` with that input; `branch-sync.yml` gains `actions: write`. This task supersedes that patch when the template ships the fix.
 <!-- SECTION:IMPLEMENTATION_NOTES:END -->
 
 ## Final Summary
