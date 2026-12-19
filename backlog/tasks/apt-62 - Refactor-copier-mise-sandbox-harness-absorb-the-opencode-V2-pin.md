@@ -34,6 +34,11 @@ Constraints:
 Decision record: Agreed with the maintainer 2026-11-03: the sandbox is
 probably going to be refactored; the pin lands inside the refactor rather
 than as a standalone commit.
+
+Related: APT-21 (Done) diagnosed the V1/V2 clash and produced the pin
+pattern this task absorbs; apt-5 (Done) is the earlier sandbox-sourced
+port. No duplicate exists — these are the only sandbox-touching tasks in
+the store.
 <!-- SECTION:DESCRIPTION:END -->
 
 ## Acceptance Criteria

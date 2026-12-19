@@ -44,6 +44,13 @@ Rejected alternatives, for the record: relying on the formatter config
 alone (disabled by default, V2 runtime unverified); relying on prek
 commit-time formatting alone (feedback arrives at commit, not in the agent
 loop).
+
+Related: APT-10 (Done) set the direct-CLI precedent this task extends to
+formatters; APT-27 is the LSP-side sibling (re-validate the stanza when V2
+restores the LSP runtime — this task is the formatter-side probe); APT-31
+is adjacent workflow tooling (commit-time restage), not guidance. No
+existing task covers the formatter probe or the guidance decision — this
+is new ground, not a duplicate.
 <!-- SECTION:DESCRIPTION:END -->
 
 ## Acceptance Criteria
