@@ -83,6 +83,16 @@ if git rev-parse -q --verify HEAD >/dev/null 2>&1; then
     --set include_git_ai=true
   git -C "$dst" init -q && git -C "$dst" add -A
   git -C "$dst" -c user.email=fixture@local -c user.name=fixture commit -qm fixture
+  # APT-30: a dirty template tree makes copier record an ephemeral WIP SHA
+  # (from its temp clone) into _commit; the update below would then die with
+  # a cryptic "pathspec did not match". Assert resolvability in THIS repo
+  # first so the failure names the trap. Checked before the update on
+  # purpose — after it, copier's error would already have fired.
+  recorded=$(sed -n 's/^_commit: //p' "$dst/.agentic-answers.yml")
+  if [ -z "$recorded" ] || ! git cat-file -e "$recorded^{commit}" 2>/dev/null; then
+    echo "ERROR: dirty template produced an ephemeral WIP SHA ($recorded); commit template work before stamping" >&2
+    exit 1
+  fi
   uv run agentic-project-template update "$dst"
   grep -q "include_git_ai: true" "$dst/.agentic-answers.yml"
   echo "update smoke OK (choices preserved)"
