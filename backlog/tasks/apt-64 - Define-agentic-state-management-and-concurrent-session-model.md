@@ -1,0 +1,71 @@
+---
+id: APT-64
+title: Define agentic state management and concurrent-session model
+status: To Do
+created_date: 2026-12-20 21:46
+labels:
+- design
+- state-management
+---
+
+## Description
+
+<!-- SECTION:DESCRIPTION:BEGIN -->
+Stateful sessions create durable, temporary, ignored, outside-worktree, and
+cross-repository state, but the agentic spec has no single model for ownership,
+scope, lifetime, cleanup, or concurrent multi-repository sessions. `spec.md`
+and `ARCHITECTURE.md` cover isolation and task state, not the whole state
+lifecycle.
+
+Ship:
+
+- Grilling decisions defining state classes, scope boundaries, ownership,
+  lifecycle, cleanup authority, and concurrency rules for agent-created state:
+  tracked durable repo files, gitignored or generated state, worktree-local
+  scratch, repo-external temp and handoff files, and cross-repo or domain
+  knowledge and records.
+- Spec and architecture changes recording the model, including whether a new
+  layer or updated behaviors are required under the one-concern-per-layer rule.
+- Explicit follow-up task boundaries or superseding records for APT-65
+  (worktree cleanup), APT-66 (handoffs), APT-67 (inter-repo forwarding), and
+  APT-68 (learning pipeline).
+
+Constraints:
+
+- Grilling/design task only; do not implement mechanisms here.
+- Read `spec.md`, `ARCHITECTURE.md`, `.context/ai-rules.md`, and existing
+  state/decision records before deciding layer placement; mark ambiguity with
+  a safe default and owner.
+- Preserve boundary owners: base templates own language state; chezmoi owns
+  personal/global state; the agentic layer stamps only project-agent concerns.
+- Do not duplicate copier-cat C7 (learnings routing), push-it-forward design
+  (ballet BAL-11), or ai-prompt-library APL-27; link them.
+
+Agreed with the maintainer 2026-12-20: state management and stateful agent
+concurrency across one or more repositories is a first-class agentic-spec
+concern.
+<!-- SECTION:DESCRIPTION:END -->
+
+## Acceptance Criteria
+<!-- AC:BEGIN -->
+- [ ] #1 State classes, scope boundaries, ownership, lifecycle, cleanup authority, and concurrency rules are recorded in durable spec/decision artifacts.
+- [ ] #2 Spec/architecture layer placement is recorded (new or updated behavior, or an explicit decline with reason).
+- [ ] #3 Follow-up task edges or superseding records are recorded for APT-65, APT-66, APT-67, and APT-68.
+- [ ] #4 uv run backlog-py board shows APT-64 with its full description and acceptance criteria.
+<!-- AC:END -->
+
+## Implementation Notes
+
+<!-- SECTION:IMPLEMENTATION_NOTES:BEGIN -->
+
+<!-- SECTION:IMPLEMENTATION_NOTES:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+
+<!-- SECTION:FINAL_SUMMARY:END -->
+
+## Definition of Done
+<!-- DOD:BEGIN -->
+<!-- DOD:END -->

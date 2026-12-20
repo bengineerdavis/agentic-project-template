@@ -1,0 +1,77 @@
+---
+id: APT-68
+title: Design vendor-agnostic learning-to-knowledge pipeline (lore fallback)
+status: To Do
+created_date: 2026-12-20 21:46
+dependencies:
+- APT-64
+labels:
+- design
+- state-management
+- knowledge
+---
+
+## Description
+
+<!-- SECTION:DESCRIPTION:BEGIN -->
+Lore's useful retention loop — errors and bugs to session learnings, learnings
+to knowledge, knowledge into project principles — is hidden in an
+unconfigurable, non-extensible process that cannot be connected to formal
+documents. The layer needs the good ideas in tool/vendor-agnostic form with a
+fallback when a tool is absent, using legally reversible open source where
+gaps remain.
+
+Ship:
+
+- Grilling/research extraction of lore's useful mechanics into requirements:
+  configurable, extensible, visible capture; consolidation into formal
+  documents, processes, scripts, best practices, policies, and guiding
+  principles for humans and agents; attribution/data ownership and plain-file
+  fallback.
+- A review-best-practices survey of existing open-source solutions against
+  those requirements, with source-verified capabilities, a license and
+  legal-reversibility check, recorded rejected options, and an adopt/adapt/build
+  decision.
+- Integration boundary with the agentic layer knowledge tiers (L2 `.context`
+  and docs), the task store, and APT-67 inter-repo routing, plus follow-up
+  implementation or research tasks.
+
+Constraints:
+
+- Grilling/research task only; do not implement a new system or vendor
+  integration here.
+- Prefer plain files and existing standards; no irreversible or non-open
+  lock-in; record licensing/provenance constraints and fallback behavior.
+- Do not hand-edit derived knowledge files or disturb unrelated `.lore.md` or
+  lore state; formal docs remain the canonical home for promoted lessons.
+- Verify capability claims against installed source, runnable artifacts, or
+  documented entry points; do not rely on recall for tool claims.
+
+Agreed with the maintainer 2026-12-20: extract lore's good retention ideas into
+configurable, extensible, tool/vendor-agnostic mechanisms with a documented
+fallback and legal-reversibility review.
+<!-- SECTION:DESCRIPTION:END -->
+
+## Acceptance Criteria
+<!-- AC:BEGIN -->
+- [ ] #1 Lore mechanics extracted into requirements, including configurable/visible capture and consolidation into formal documents, processes, scripts, best practices, policies, and principles for humans and agents.
+- [ ] #2 Research compares existing open-source options against the requirements, verifies capability claims, checks legal/license reversibility, and records rejected options.
+- [ ] #3 Decision covers adopt, adapt, or build a minimal fallback, integration with L2 docs/task store/APT-67 routing, and follow-up tasks.
+- [ ] #4 uv run backlog-py board shows APT-68 with its full description and acceptance criteria.
+<!-- AC:END -->
+
+## Implementation Notes
+
+<!-- SECTION:IMPLEMENTATION_NOTES:BEGIN -->
+
+<!-- SECTION:IMPLEMENTATION_NOTES:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+
+<!-- SECTION:FINAL_SUMMARY:END -->
+
+## Definition of Done
+<!-- DOD:BEGIN -->
+<!-- DOD:END -->

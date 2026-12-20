@@ -1,0 +1,76 @@
+---
+id: APT-66
+title: Define temporary handoff lifecycle for intra- and inter-repo work
+status: To Do
+created_date: 2026-12-20 21:46
+dependencies:
+- APT-64
+labels:
+- design
+- state-management
+- handoff
+---
+
+## Description
+
+<!-- SECTION:DESCRIPTION:BEGIN -->
+Handoffs meant to transfer context between sessions become leftover repo
+artifacts: the installed handoff skill saves to temp but never deletes,
+repo-root `HANDOFF.md` and tracked `.claude/HANDOFF-*` docs persist, and
+`/resume` expects a project `HANDOFF.md`. The maintainer wants handoffs to be
+temporary documents both intra-repo and inter-repo.
+
+Ship:
+
+- Grilling decisions defining handoff as a state and artifact type: temporary
+  vs durable, scope (session, intra-repo, inter-repo, cross-machine), location
+  (such as `$TMPDIR`/agent temp root vs repo), naming, discovery (`/resume` or
+  pointer), owner, and delete-after-use or abandonment rule.
+- Disposition of existing handoff leftovers and the layer-vs-dotfiles split
+  for discovery, permissions, cleanup, and any mechanical guard or check.
+- Follow-up implementation/design task(s) for the agentic layer plus explicit
+  recommendations and owners for dotfiles/chezmoi surfaces (global `/resume`,
+  tmpfiles cleanup).
+
+Constraints:
+
+- Grilling/design task only; record decisions in durable repo artifacts
+  (spec, backlog decisions, docs), never in a temporary handoff.
+- Do not edit chezmoi, ai-prompt-library, or other repositories from this
+  task; report cross-repo recommendations instead.
+- Durable findings, contracts, and lessons belong in tasks/specs/docs/issues;
+  only the transfer document is temporary.
+- Evidence checked 2026-12-20: the installed handoff skill has no delete step;
+  chezmoi's `resume.md` reads project `HANDOFF.md`; Linux tmpfiles ages
+  `~/.cache/tmp` after 30 days while Darwin cleanup is unhandled. Re-verify
+  before acting.
+- Do not delete others' leftovers without confirmation; do not hand-edit
+  `.lore.md`; stay within existing alint/prek patterns.
+
+Agreed with the maintainer 2026-12-20: handoffs are temporary documents,
+deleted after use; durable outcomes live in tasks/specs/docs.
+<!-- SECTION:DESCRIPTION:END -->
+
+## Acceptance Criteria
+<!-- AC:BEGIN -->
+- [ ] #1 Handoff state/artifact type, temporary-vs-durable boundary, intra-/inter-repo scope, location, discovery, ownership, and delete-after-use decisions are recorded durably.
+- [ ] #2 Existing leftover disposition and agentic-layer vs dotfiles/chezmoi ownership boundaries are recorded.
+- [ ] #3 Follow-up implementation task(s) and cross-repo recommendations with owners are recorded; no other repository is modified.
+- [ ] #4 uv run backlog-py board shows APT-66 with its full description and acceptance criteria.
+<!-- AC:END -->
+
+## Implementation Notes
+
+<!-- SECTION:IMPLEMENTATION_NOTES:BEGIN -->
+
+<!-- SECTION:IMPLEMENTATION_NOTES:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+
+<!-- SECTION:FINAL_SUMMARY:END -->
+
+## Definition of Done
+<!-- DOD:BEGIN -->
+<!-- DOD:END -->
