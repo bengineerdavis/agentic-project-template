@@ -60,6 +60,7 @@ Suggested skills (call when grabbed):
 - If the checkout, worktree, or task state is diverged or unclear: `reconcile-workflow` before claiming.
 - Do not call `research` or dispatch a research subagent: `.context/ai-rules.md` requires primary-source research in the main session; run the open-source survey here with `review-best-practices`.
 - After decisions: `to-spec` then `to-tickets` if the follow-up is a multi-session build; otherwise `implement` here (`tdd` for behavior work, `code-review` before landing, `pr` when publishing). Use `retro` at close if environment learnings surfaced.
+- Manual-step reminder: when the session reaches a user-invoked step (such as `to-spec`, `to-tickets`, `implement`, `handoff`, or `retro`), stop and remind the user which manual step is ready and why this session chose it (1–2 sentences) for now; the model cannot invoke it.
 
 Session reference: OpenCode `ses_e86d17045ffe1HLPEq3DR0VSi1` (2026-12-20,
 copier-cat workspace) — originating discussion of temporary handoffs,
