@@ -47,6 +47,17 @@ Constraints:
 
 Agreed with the maintainer 2026-12-20: route inter-repo lessons and state by
 domain/subject ownership using push-it-forward and copier-cat where they fit.
+Suggested skills (call when grabbed):
+
+- `grilling` and `domain-modeling` — the `/grill-with-docs` flow; call the Skill tool twice, keep one ticket per session, and record decisions in durable spec/decision docs.
+- `review-best-practices` — compare existing tools and standards against the requirement before proposing anything new; record rejected options.
+- `writing-for-agents` — governs any spec, decision, rule, skill, or agent-facing document this task writes.
+- `backlog-task` — when creating or editing follow-up task records.
+- `commit-hygiene` — before committing task or decision changes.
+- If the checkout, worktree, or task state is diverged or unclear: `reconcile-workflow` before claiming.
+- If a question needs a runnable answer: `prototype` (throwaway on a prototype branch), bridged with `handoff` out and back.
+- After decisions: `to-spec` then `to-tickets` if the follow-up is a multi-session build; otherwise `implement` here (`tdd` for behavior work, `code-review` before landing, `pr` when publishing). Use `retro` at close if environment learnings surfaced.
+
 Session reference: OpenCode `ses_e86d17045ffe1HLPEq3DR0VSi1` (2026-12-20,
 copier-cat workspace) — originating discussion of temporary handoffs,
 leftover artifacts, worktree-close cleanup, state management and concurrency,
