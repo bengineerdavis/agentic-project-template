@@ -48,6 +48,13 @@ Constraints:
 Agreed with the maintainer 2026-12-20: branch-close cleanup should automate
 confirmations and feedback, and loose or temporary session files need a
 declared or recorded fate.
+Session reference: OpenCode `ses_e86d17045ffe1HLPEq3DR0VSi1` (2026-12-20,
+copier-cat workspace) — originating discussion of temporary handoffs,
+leftover artifacts, worktree-close cleanup, state management and concurrency,
+inter-repo forwarding, and lore's replaceable knowledge loop. Session
+context/evidence map:
+`/home/bdavis/.cache/tmp/opencode/handoff-agentic-template-handoff-lifecycle-2026-12-20.md`
+(temporary; delete after use).
 <!-- SECTION:DESCRIPTION:END -->
 
 ## Acceptance Criteria
