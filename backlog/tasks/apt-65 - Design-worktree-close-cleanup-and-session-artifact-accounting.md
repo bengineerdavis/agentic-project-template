@@ -87,7 +87,24 @@ is complete or abandoned.
 ## Implementation Notes
 
 <!-- SECTION:IMPLEMENTATION_NOTES:BEGIN -->
+2026-12-21 — candidate behavior contract from the DOT-410 retro; input to
+grill, not settled:
 
+1. Worktrunk `pre-merge` runs `roborev review --branch --wait` — aggregate
+   review at the integration point; exit 1 blocks the merge.
+2. `pre-remove` inspects, reports, and requests confirmation before
+   deletion — the destructive-artifact gate.
+3. `post-remove` does background, best-effort cleanup.
+4. Semantic disposition stays human: roborev reports missing requirements;
+   deferral adjudication, ownership, and claim release are HITL decisions.
+5. A Python context-manager companion serves in-process callers only; hooks
+   remain the lifecycle trigger (SIGKILL, host failure, and another
+   session's `wt remove` stay outside its reach).
+6. Artifact declaration/fate and the worktrunk-hooks / agentic-CLI /
+   user-dotfiles boundary consume this task after APT-64's state classes.
+
+Dotfiles PR #229 already gates commit and push; dotfiles DOT-487 queues the
+pre-merge hook patch that extends option E to the integration point.
 <!-- SECTION:IMPLEMENTATION_NOTES:END -->
 
 ## Final Summary
