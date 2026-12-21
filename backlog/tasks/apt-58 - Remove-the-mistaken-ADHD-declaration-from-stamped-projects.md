@@ -1,9 +1,9 @@
 ---
 id: APT-58
 title: Remove the mistaken ADHD declaration from stamped projects
-status: To Do
+status: Done
 created_date: 2026-11-21 22:13
-updated_date: 2026-11-23 18:59
+updated_date: 2026-11-25 00:21
 ---
 
 ## Description
