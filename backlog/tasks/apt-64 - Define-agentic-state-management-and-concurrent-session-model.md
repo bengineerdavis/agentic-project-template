@@ -44,6 +44,9 @@ Constraints:
 Agreed with the maintainer 2026-12-20: state management and stateful agent
 concurrency across one or more repositories is a first-class agentic-spec
 concern.
+Agreed with the maintainer 2026-12-21: the DOT-410 semantic-review and
+session-closeout retro design work moves into this task as input;
+implementation stays in follow-up tasks.
 Suggested skills (call when grabbed):
 
 - `grilling` and `domain-modeling` — the `/grill-with-docs` flow; call the Skill tool twice, keep one ticket per session, and record decisions in durable spec/decision docs.
@@ -82,7 +85,29 @@ is complete or abandoned.
 ## Implementation Notes
 
 <!-- SECTION:IMPLEMENTATION_NOTES:BEGIN -->
+2026-12-21 — design input moved here from the dotfiles DOT-410
+semantic-review/session-closeout retro, at the maintainer's direction:
 
+- Two sides to model as one final-state check. Semantic: which accepted
+  behaviors are present, intentionally changed, deferred with an owner, or
+  silently dropped. Operational: which claims, processes, worktrees,
+  branches, files, and unpublished records a session still owns, and each
+  one's fate. A green suite proves integration, not surviving behavior; a
+  deferral needs a visible owner and artifact; a silently dropped behavior
+  blocks merge.
+- Verified automation surfaces (probed 2026-12-21): Worktrunk v0.81.0 runs
+  pre/post hooks for switch, start, commit, merge, remove; roborev `review
+  --branch --wait` blocks on exit 1, and `--type goal` takes `--plan` (the
+  installed binary has no `--spec` flag).
+- Task-change evidence today: `git log --follow` is the full content
+  timeline, `orchestration record-run` carries execution evidence, and
+  `updated_date` holds only the latest edit. If a semantic-decision register
+  is wanted, this task's state model should decide its home; the retro's
+  recommendation is this task rather than a repo-local ADR, because the
+  queue tool and the pattern are fleet-wide. Dotfiles DOT-460 carries the
+  interim practice until then.
+- The retro's full transfer document lives in a dotfiles PR-branch worktree
+  scheduled for deletion; this note is its durable distillation.
 <!-- SECTION:IMPLEMENTATION_NOTES:END -->
 
 ## Final Summary
