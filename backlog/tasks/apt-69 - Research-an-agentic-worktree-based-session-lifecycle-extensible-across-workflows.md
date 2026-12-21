@@ -46,6 +46,44 @@ sessions but has no ai-prompt-library `skills/` home — only
 cannot be stamped to other machines. If APT-stamped sessions elsewhere
 should run ADHD-mode ideation, the skill needs a distribution home
 first; that is a maintainer decision.
+
+2026-12-21 — first ADHD-mode run executed early at the maintainer's
+request (5 isolated divergent frames, 30 ideas; scored/clustered; top 3
+deepened). Distillation:
+
+Clusters by angle: evidence-by-construction (deposit at acquisition,
+closeout reconciles rather than reconstructs); refusal-by-default
+dispositions (deferral valid only with the owner's recorded acceptance;
+lapse is not release; scrap needs a human signature); death-by-
+construction artifacts (scratch and handoffs die with the worktree;
+promotion is the sole survival path); lifecycle-as-data (session-kind
+profiles declare which artifacts and hooks apply); synchronous
+detection (the hook enabling a transition is the one verifying it — no
+later sweep); inheritance/chain transfer (forks and lease adoption move
+state without documents).
+
+Shortlist: (1) born-doomed artifacts — post-remove inventory gate,
+promotion into task files as the only survival path, temp-dir pileups
+become structurally impossible; (2) disposition-as-commit-trailers —
+`Survived:` / `Changed-intent:` / `Deferred-owner:` trailers accumulate
+on the branch, roborev goal review reads the trail and treats any
+behavior with no trailer as a candidate silent drop, humans arbitrate
+residuals; (3) acceptance-gated deferrals — a deferral's acceptance_ref
+must resolve to a record authored by someone other than the session,
+else it downgrades to silently-dropped with a visible incident.
+
+Traps flagged: reconstructing a reviewable branch at close (the review
+certifies only the reconstruction — the audit hole); an "abandoned"
+terminal state with an empty checklist (invites gaming); batched sweep
+waves (a sweeper engine in disguise, violates the no-second-engine
+constraint).
+
+Load-bearing risks: misclassification at promotion is irrecoverable
+data loss (mitigate with a hard, human-confirmed inventory gate);
+trailer integrity (a false `Survived:` stamp must be treated as a claim
+to verify, never evidence); ack fatigue and identity gaming (standing
+consents with expiry, borrowed from contract law's duty-to-speak, cap
+the request volume).
 <!-- SECTION:IMPLEMENTATION_NOTES:END -->
 
 ## Final Summary
