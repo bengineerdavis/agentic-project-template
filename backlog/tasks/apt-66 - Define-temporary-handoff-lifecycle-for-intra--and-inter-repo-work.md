@@ -87,7 +87,18 @@ is complete or abandoned.
 ## Implementation Notes
 
 <!-- SECTION:IMPLEMENTATION_NOTES:BEGIN -->
+2026-12-21 — live specimens from the DOT-410 retro, for the leftover
+disposition work:
 
+- The evidence map this task cites
+  (~/.cache/tmp/opencode/handoff-agentic-template-handoff-lifecycle-2026-12-20.md)
+  was still present 2026-12-21T05:23Z, a day after it was written — the
+  never-deleted-handoff pattern this task exists to end. It stays until the
+  three citing tasks consume it, then it is a delete-after-use candidate.
+- The retro's own transfer documents live in a dotfiles PR-branch worktree
+  (.worktrees/dot-410-version/.scratch/) that goes away when PR #225 closes
+  — a second instance of durable findings stranded in temporary locations.
+  The durable distillation now sits in APT-64's implementation notes.
 <!-- SECTION:IMPLEMENTATION_NOTES:END -->
 
 ## Final Summary
