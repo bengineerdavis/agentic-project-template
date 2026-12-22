@@ -1,11 +1,14 @@
 ---
 id: APT-69.1
 title: Decide the roborev opt-in question and what turning it off strips
-status: To Do
+status: In Progress
 created_date: 2026-12-21 20:45
 labels:
 - wayfinder:grilling
 parent_task_id: APT-69
+assignee:
+- opencode
+updated_date: 2026-12-22 03:41
 ---
 
 ## Description
