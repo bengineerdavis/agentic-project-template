@@ -19,7 +19,7 @@ Destination:
 Notes:
 
 - Skills: grilling, domain-modeling, backlog-task. Tracker mapping: this task is the map; decisions are child tasks (--parent); blockers are dependencies.
-- Related: APT-26 (verify stamped roborev wiring), APT-38 (roborev hooks skill), dotfiles DOT-464 (daemon as a service), DOT-465 (machine install via mise pipx).
+- Related: APT-26 (verify stamped roborev wiring), APT-38 (roborev hooks skill), dotfiles DOT-488 (daemon as a service), DOT-489 (machine install via mise pipx).
 
 Decisions so far:
 
@@ -32,7 +32,7 @@ Not yet specified:
 
 Out of scope:
 
-- How each machine installs and runs the roborev daemon. The dotfiles repo owns that (DOT-464, DOT-465).
+- How each machine installs and runs the roborev daemon. The dotfiles repo owns that (DOT-488, DOT-489).
 <!-- SECTION:DESCRIPTION:END -->
 
 ## Acceptance Criteria

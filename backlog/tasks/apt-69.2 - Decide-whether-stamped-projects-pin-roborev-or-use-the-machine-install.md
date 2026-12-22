@@ -11,7 +11,7 @@ parent_task_id: APT-69
 ## Description
 
 <!-- SECTION:DESCRIPTION:BEGIN -->
-fragments/tools/roborev/mise.toml pins github:kenn-io/roborev = latest in each project. On 2026-12-21 a stale mise-installed roborev (v0.75) shadowed the machine's v0.79 and the daemon refused to start (database schema 27, release supports 14). One daemon and one database serve every repo on a machine, so a per-project version can break all of them. The dotfiles repo is moving the machine install to mise pipx:roborev (DOT-465).
+fragments/tools/roborev/mise.toml pins github:kenn-io/roborev = latest in each project. On 2026-12-21 a stale mise-installed roborev (v0.75) shadowed the machine's v0.79 and the daemon refused to start (database schema 27, release supports 14). One daemon and one database serve every repo on a machine, so a per-project version can break all of them. The dotfiles repo is moving the machine install to mise pipx:roborev (DOT-489).
 
 Question:
 
