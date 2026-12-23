@@ -8,7 +8,7 @@ labels:
 parent_task_id: APT-69
 assignee:
 - opencode
-updated_date: 2026-12-22 03:41
+updated_date: 2026-12-23 02:41
 ---
 
 ## Description
@@ -29,7 +29,7 @@ Question:
 ## Implementation Notes
 
 <!-- SECTION:IMPLEMENTATION_NOTES:BEGIN -->
-
+Q1 answered 2026-12-22 (author picked option a): copier.yml gains include_roborev, default true. Existing projects keep roborev; matches include_backlog. Rejected: (b) default false, because every project stamped today would have to opt back in; (c) no question, because it keeps roborev on machines without the daemon and only fixes warnings. Open: Q2, the full list of what false removes.
 <!-- SECTION:IMPLEMENTATION_NOTES:END -->
 
 ## Final Summary
