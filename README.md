@@ -40,7 +40,7 @@ copier copy gh:bengineerdavis/agentic-project-template my-project
 | --- | --- |
 | Environment | `mise.toml` fragment merged in (roborev, alint, dotagents, prek, tombi, opencode pins + tasks) |
 | File isolation | worktrunk (`wt`) + one-worktree-per-task workflow docs |
-| Orchestration | `AGENTS.md` section, `.context/ai-rules.md` + `glossary.md`, `.opencode/agents/review-deep.md` |
+| Orchestration | `AGENTS.md` section, `.context/ai-rules.md` + `glossary.md`, `.opencode/agents/review-deep.md`, contextual `/new` command |
 | LLM deps | `agents.toml` (pinned skills, subagents, MCP), `dotagents --project install` task, `add-mcp` skill |
 | Review loops | roborev tasks + hook, `mise run review-deep`, `docs/reviews/` |
 | Task management | `backlog/` task store (backlog-py), initialized by the `backlog-init` task |

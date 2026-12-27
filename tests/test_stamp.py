@@ -77,6 +77,12 @@ def test_stamped_project_gets_opencode_surface(fresh_stamp: Path) -> None:
     assert (fresh_stamp / ".opencode" / "agents" / "review-deep.md").exists()
 
 
+def test_stamped_project_gets_contextual_new_command(fresh_stamp: Path) -> None:
+    command = (fresh_stamp / ".opencode" / "commands" / "new.md").read_text()
+    assert "HANDOFF.md" in command
+    assert "Rename the current session" in command
+
+
 def test_stamped_opencode_json_wires_lsp(fresh_stamp: Path) -> None:
     """apt-10 AC2: the lsp section rides the RENDERED_SHARED merge — a
     stamped project gets the alint server wired into opencode.json."""
