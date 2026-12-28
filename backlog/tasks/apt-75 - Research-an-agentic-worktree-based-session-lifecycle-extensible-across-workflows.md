@@ -1,5 +1,5 @@
 ---
-id: APT-69
+id: APT-75
 title: Research an agentic worktree-based session lifecycle extensible across workflows
 status: To Do
 created_date: 2026-12-21 15:53
@@ -26,6 +26,12 @@ Constraints:
 Requested by the maintainer 2026-12-21: queue the worktree-based agentic lifecycle question as deep-research and ADHD-mode session requests, extensible to different workflows.
 
 Suggested skills (call when grabbed): `research` carries the deep-research session mode; `backlog-task` for the follow-up task split; `commit-hygiene` before committing. ADHD-mode divergent ideation is requested as a session mode; its skill currently has no ai-prompt-library skills/ home (see Implementation Notes).
+
+Session reference: OpenCode `ses_d690149b2ffecmuwMy3DpWK2mK` (2026-12-21, dotfiles DOT-410 semantic-review/session-closeout retro — key phrase `DOT410-SEMANTIC-CLOSEOUT-RETRO`). Session context/evidence map: the transfer document at `/home/bdavis/.local/share/chezmoi/.worktrees/dot-410-semantic-closeout-retro/.scratch/DOT410-SEMANTIC-CLOSEOUT-RETRO-CONTINUATION-20261221T0526Z.md` (temporary; delete after use). The task record and the Implementation Notes distillation remain authoritative if the map is gone.
+
+Fresh-session pickup: claim this task in a worktree from the current `main`, read this task and the linked handoff context map, and call the `handoff` skill when transferring to another session. The task record and repository artifacts remain authoritative if the temporary map is gone; delete the map once the work is complete or abandoned.
+
+Manual-step reminder: when the session reaches a user-invoked step (such as `to-spec`, `to-tickets`, `implement`, `handoff`, or `retro`), stop and remind the user which manual step is ready and why this session chose it (1–2 sentences); the model cannot invoke it.
 <!-- SECTION:DESCRIPTION:END -->
 
 ## Acceptance Criteria
@@ -46,6 +52,11 @@ sessions but has no ai-prompt-library `skills/` home — only
 cannot be stamped to other machines. If APT-stamped sessions elsewhere
 should run ADHD-mode ideation, the skill needs a distribution home
 first; that is a maintainer decision.
+
+2026-12-23 — renumbered from APT-69 to APT-75 on ID collision: origin's
+APT-69 went to "Map per-project roborev opt-in for stamped projects"
+(with subtasks 69.1–69.4) while this task sat unpublished on the other
+checkout. Content unchanged.
 
 2026-12-21 — first ADHD-mode run executed early at the maintainer's
 request (5 isolated divergent frames, 30 ideas; scored/clustered; top 3

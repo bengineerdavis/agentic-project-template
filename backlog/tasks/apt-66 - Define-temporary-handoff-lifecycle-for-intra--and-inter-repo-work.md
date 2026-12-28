@@ -68,6 +68,12 @@ inter-repo forwarding, and lore's replaceable knowledge loop. Session
 context/evidence map:
 `/home/bdavis/.cache/tmp/opencode/handoff-agentic-template-handoff-lifecycle-2026-12-20.md`
 (temporary; delete after use).
+
+Fresh-session pickup: claim this task in a worktree from the current `main`,
+read this task and the linked handoff context map, and call the `handoff` skill
+when transferring to another session. The task record and repository artifacts
+remain authoritative if the temporary map is gone; delete the map once the work
+is complete or abandoned.
 <!-- SECTION:DESCRIPTION:END -->
 
 ## Acceptance Criteria
