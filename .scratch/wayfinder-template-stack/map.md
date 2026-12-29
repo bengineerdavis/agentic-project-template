@@ -83,10 +83,10 @@ and a removal plan — with nothing left to decide before ticketing.
   table? one section per concern?) — clear once two or three concerns have
   resolved; not specifiable now.
 - **The copier-cat MCP service** (fleet-level intelligent project creation
-  + stamped-project operation): the destination of the agent-operation
-  constraint but beyond this map — graduates into its own effort once the
-  operation contract (T6) is stable. Fog records the dependency, not the
-  design.
+  - stamped-project operation): the destination of the agent-operation
+    constraint but beyond this map — graduates into its own effort once the
+    operation contract (T6) is stable. Fog records the dependency, not the
+    design.
 - **The layer is usable through copier alone** (found 2026-11-08, chartered
   2026-11-09 as T11). Supersedes the earlier framing of this fog item, which
   said pure-copier needed "`_tasks` hooks plus a first-render path" — testing
@@ -111,19 +111,19 @@ and a removal plan — with nothing left to decide before ticketing.
 
 <!-- child issues; local-markdown tracker = one file per ticket -->
 
-| Ticket | Type | Blocked by | Status |
-|---|---|---|---|
-| [T1 — Inventory: what does each stack repo own today?](t1-inventory.md) | research | — | RESOLVED |
-| [T2 — Layered-file composition: where does CODING_STANDARDS.md live, and how do sections merge?](t2-standards-composition.md) | grilling | T1, T3 | RESOLVED |
-| [T3 — Ownership split: agentic layer inherits from the python repo](t3-ownership-split.md) | grilling | T1 | RESOLVED |
-| [T4 — Migration mechanics for concern moves](t4-migration-mechanics.md) | grilling | T2, T7 | OPEN (blocked) |
-| [T5 — Structure as spine: alint bundles enforce the expected layout, for the template repo and stamped projects](t5-structure-as-spine.md) | grilling | — | OPEN — frontier |
-| [T6 — Agent-facing operation surface: each stamped project carries a skill for layer operations](t6-agent-operation-surface.md) | grilling | — | OPEN — frontier |
-| [T7 — Meta↔base composition contract: how do a base's answers compose with the meta's?](t7-meta-base-composition-contract.md) | grilling | T3, T8 | OPEN (blocked) |
-| [T8 — Project-type taxonomy: which axes exist, who asks them, and what acts on them](t8-project-type-taxonomy.md) | grilling | T3 | OPEN — frontier |
-| [T9 — License guidance: a choosealicense-style surface for the licensing decision](t9-license-guidance.md) | grilling | T3 | OPEN — frontier |
-| [T10 — The agnostic base: build the noun python is standing in for](t10-agnostic-base.md) | grilling → build | T7, T8 | OPEN (blocked) |
-| [T11 — Copier boundary discipline: the layer's template should stand without the CLI](t11-copier-boundary-discipline.md) | grilling | — | OPEN — frontier |
+| Ticket                                                                                                                                     | Type             | Blocked by | Status          |
+| ------------------------------------------------------------------------------------------------------------------------------------------ | ---------------- | ---------- | --------------- |
+| [T1 — Inventory: what does each stack repo own today?](t1-inventory.md)                                                                    | research         | —          | RESOLVED        |
+| [T2 — Layered-file composition: where does CODING_STANDARDS.md live, and how do sections merge?](t2-standards-composition.md)              | grilling         | T1, T3     | RESOLVED        |
+| [T3 — Ownership split: agentic layer inherits from the python repo](t3-ownership-split.md)                                                 | grilling         | T1         | RESOLVED        |
+| [T4 — Migration mechanics for concern moves](t4-migration-mechanics.md)                                                                    | grilling         | T2, T7     | OPEN (blocked)  |
+| [T5 — Structure as spine: alint bundles enforce the expected layout, for the template repo and stamped projects](t5-structure-as-spine.md) | grilling         | —          | OPEN — frontier |
+| [T6 — Agent-facing operation surface: each stamped project carries a skill for layer operations](t6-agent-operation-surface.md)            | grilling         | —          | OPEN — frontier |
+| [T7 — Meta↔base composition contract: how do a base's answers compose with the meta's?](t7-meta-base-composition-contract.md)              | grilling         | T3, T8     | OPEN (blocked)  |
+| [T8 — Project-type taxonomy: which axes exist, who asks them, and what acts on them](t8-project-type-taxonomy.md)                          | grilling         | T3         | OPEN — frontier |
+| [T9 — License guidance: a choosealicense-style surface for the licensing decision](t9-license-guidance.md)                                 | grilling         | T3         | OPEN — frontier |
+| [T10 — The agnostic base: build the noun python is standing in for](t10-agnostic-base.md)                                                  | grilling → build | T7, T8     | OPEN (blocked)  |
+| [T11 — Copier boundary discipline: the layer's template should stand without the CLI](t11-copier-boundary-discipline.md)                   | grilling         | —          | OPEN — frontier |
 
 **Frontier:** T5, T6, T8, T9, T11. (T2 resolved 2026-11-07; T4 unblocked from
 T2, still waiting on T7. T11 chartered 2026-11-09 from the maintainer's
