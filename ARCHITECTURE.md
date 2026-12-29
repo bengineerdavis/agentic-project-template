@@ -89,9 +89,9 @@ One concern: how agents learn to work here and who does what.
   seeded `.lore.md` (machine-curated long-term knowledge, `include_lore`,
   opt-out; lore owns the file and its AGENTS.md section — the layer only
   seeds and points at it).
-- Stamped: always. `/new` names the current session from the handoff or other
-  project context and resumes its work; it deliberately overrides built-in
-  session creation rather than invoking a plugin.
+- Stamped: always. `/handoff` names the current session from the handoff or other
+  project context and resumes its work; native `/new` session creation stays
+  untouched — grabbing the handoff is a separate act, not an override.
 - consult-llm (second opinions, `/consult`, `/debate`) lives here, opt-in.
 - Agent-facing LSP wiring (apt-9, done in apt-10 for opencode): the `lsp`
   section in the stamped `opencode.json` merges through `RENDERED_SHARED`
@@ -148,17 +148,19 @@ One concern: the repository keeps its shape without a reviewer remembering it.
 - Owned by: `.alint.yml` (agent-hygiene, agent-context, oss-baseline, gated
   ecosystem rulesets), prek wiring, `alint export-agents-md` sync so
   `AGENTS.md` matches the enforced rules.
+
 - Stamped: always.
+
 - Division of labor (no overlapping checkers). One wiring mechanism — prek
   hooks, CI, the `agent` output format — carries four checker families, each
   with its own concern and rule source:
 
-  | Family | Concern | Rule source | Tools | v1 |
-  | --- | --- | --- | --- | --- |
-  | Structure & content hygiene | repo shape, file existence/naming, whitespace, newlines, merge markers | alint bundled rulesets + project `.alint.yml` | alint | stamped |
-  | Code/config semantics | language correctness of code and config files | base template | tombi (gate stamped by the layer), ruff, … | base-owned |
-  | Prose & docs | documentation quality: plain language, spelling, links | house writing standard (dotfiles spec) | vale, flowmark, codespell, lychee | future lane |
-  | Agentic context | quality of the layer's own artifacts: `AGENTS.md`, skills, prompts | prompt-spec standard; skillet grammar for skills | promptlint; skillet validate; alint `agent-context` (structural subset) | future lane |
+  | Family                      | Concern                                                                | Rule source                                      | Tools                                                                   | v1          |
+  | --------------------------- | ---------------------------------------------------------------------- | ------------------------------------------------ | ----------------------------------------------------------------------- | ----------- |
+  | Structure & content hygiene | repo shape, file existence/naming, whitespace, newlines, merge markers | alint bundled rulesets + project `.alint.yml`    | alint                                                                   | stamped     |
+  | Code/config semantics       | language correctness of code and config files                          | base template                                    | tombi (gate stamped by the layer), ruff, …                              | base-owned  |
+  | Prose & docs                | documentation quality: plain language, spelling, links                 | house writing standard (dotfiles spec)           | vale, flowmark, codespell, lychee                                       | future lane |
+  | Agentic context             | quality of the layer's own artifacts: `AGENTS.md`, skills, prompts     | prompt-spec standard; skillet grammar for skills | promptlint; skillet validate; alint `agent-context` (structural subset) | future lane |
 
   The layer's hook fragment contributes only the tombi gate and the alint
   gate. Generic pre-commit builtins are the base template's business. Where a
@@ -187,13 +189,13 @@ Several layers legitimately touch the same file. The rule (spec: Composition
 — the layer never clobbers what it lands on) is that the CLI owns every such
 merge deterministically:
 
-| Shared file | Touched by | Merge |
-| --- | --- | --- |
-| `mise.toml` | L0 fragment | TOML deep-merge of `[tools]`/`[tasks]`; removes the layer's legacy bare pin when the same tool moved to a backend-prefixed key (spec: Composition, backend-move scenario) |
-| `prek.toml` | L6 hooks | TOML `[[repos]]` merge; a legacy `.pre-commit-config.yaml` is appended to in its own format instead, so prek never drops existing hooks |
-| `.config/wt.toml` | L1 worktree hooks | TOML deep-merge (base wins per key), created when absent |
-| `.gitignore` | L0, L4, L7 entries | append missing lines |
-| `AGENTS.md` | L2 router | insert marked section, idempotent |
+| Shared file       | Touched by         | Merge                                                                                                                                                                     |
+| ----------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `mise.toml`       | L0 fragment        | TOML deep-merge of `[tools]`/`[tasks]`; removes the layer's legacy bare pin when the same tool moved to a backend-prefixed key (spec: Composition, backend-move scenario) |
+| `prek.toml`       | L6 hooks           | TOML `[[repos]]` merge; a legacy `.pre-commit-config.yaml` is appended to in its own format instead, so prek never drops existing hooks                                   |
+| `.config/wt.toml` | L1 worktree hooks  | TOML deep-merge (base wins per key), created when absent                                                                                                                  |
+| `.gitignore`      | L0, L4, L7 entries | append missing lines                                                                                                                                                      |
+| `AGENTS.md`       | L2 router          | insert marked section, idempotent                                                                                                                                         |
 
 Everything else the layer stamps lives in paths no base template owns
 (`.context/`, `.opencode/`, `.agents/`, `agents.toml`, `.alint.yml`,
