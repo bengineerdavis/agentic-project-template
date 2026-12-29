@@ -20,6 +20,8 @@ Constraints:
 - pyright stays builtin-from-PATH unless opencode V2 changes its auto-start behavior
 
 Decision record: Recorded 2026-11-04 per roborev review 259 (Medium) on e96ea97 — the apt-10 scenario's accepted substitute is documented in spec.md; this task closes the loop when upstream changes.
+
+Related: APT-63 is the formatter-side sibling — same parse-but-inert V2 risk, different config surface (formatter vs lsp) and different decision (guidance vs stanza correction); the two probes are independent.
 <!-- SECTION:DESCRIPTION:END -->
 
 ## Acceptance Criteria

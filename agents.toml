@@ -7,5 +7,9 @@ name = "commit-hygiene"
 source = "bengineerdavis/ai-prompt-library"
 
 [[skills]]
+name = "research"
+source = "bengineerdavis/ai-prompt-library"
+
+[[skills]]
 name = "backlog-task"
 source = "bengineerdavis/ai-prompt-library"

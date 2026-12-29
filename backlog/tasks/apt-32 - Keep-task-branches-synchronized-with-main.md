@@ -8,7 +8,7 @@ orchestration:
   lease_owner: opencode-branch-sync
   lease_expires_at: '2026-11-05T19:28:42.575656Z'
   version: 1
-updated_date: 2026-11-05 18:52
+updated_date: 2026-12-17 04:50
 ---
 
 ## Description
@@ -29,6 +29,7 @@ Start every new worktree from a fetched, fast-forwarded default branch; update s
 
 <!-- SECTION:IMPLEMENTATION_NOTES:BEGIN -->
 Draft published 2026-11-05: agentic-project-template PR #4; dotfiles adoption PR #131. Local fresh-base behavior verified through real Worktrunk creation; dirty/diverged main fails closed. 66 template tests and 11 dotfiles focused tests pass; actionlint passes. Live dotfiles dry-run identified six behind PRs and sent no updates. GitHub allow_update_branch enabled for template, dotfiles, and loreai. PR #4 remains unmerged; no workflow is active from these drafts.
+2026-12-17: dotfiles adopted a local stopgap, PR #217 (DOT-434) — after update-branch the sync waits for the new head and dispatches tests.yml through workflow_dispatch with inputs.base; the template fix is APT-59.
 <!-- SECTION:IMPLEMENTATION_NOTES:END -->
 
 ## Final Summary

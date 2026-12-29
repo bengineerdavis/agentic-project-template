@@ -1,8 +1,9 @@
 ---
 id: APT-30
 title: Guard against copier dirty-template WIP stamps
-status: To Do
+status: Done
 created_date: 2026-11-04 19:58
+updated_date: 2026-12-19 17:29
 ---
 
 ## Description
@@ -22,15 +23,15 @@ Constraints:
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 test-template's update scenario asserts the stamped _commit resolves (git cat-file -e) and names the dirty-template trap in its failure output
+- [x] #1 test-template's update scenario asserts the stamped _commit resolves (git cat-file -e) and names the dirty-template trap in its failure output
 <!-- AC:END -->
 
 ## Implementation Notes
 
 <!-- SECTION:IMPLEMENTATION_NOTES:BEGIN -->
-
+Taken 2026-12-19: worktree apt-30-dirty-template-guard. Evidence base: 2026-11-03 apt-22 session diagnosis (stamp matrix died at update with 'pathspec did not match'; root cause copier recording an ephemeral WIP SHA from its temp clone when the template tree is dirty).
+Guard verified both ways in worktree apt-30-dirty-template-guard (commit b2ffc90): dirty tree (modified tracked file) → matrix fails with the named trap message and the ephemeral SHA; clean tree → full matrix green, update smoke OK. Check placed before the update call so copier's cryptic pathspec error never masks the named failure. Dogfood note: the guard caught its own author's uncommitted mise.toml edit on the first green attempt.
 <!-- SECTION:IMPLEMENTATION_NOTES:END -->
-
 ## Final Summary
 
 <!-- SECTION:FINAL_SUMMARY:BEGIN -->

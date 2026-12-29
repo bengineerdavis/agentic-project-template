@@ -45,3 +45,14 @@ agentic layer only.
 - Never hand-edit or hand-merge a tool's derived knowledge file (for example
   `.lore.md`): it is a render of a database, and the next export discards
   anything the database never held. Reconcile through the tool's own CLI.
+- Research runs in the main session, not a subagent: dispatched research
+  agents inherit the parent conversation and summarize it back instead of
+  researching (verified 8 times). Do the reading here; subagents stay
+  reserved for tightly-scoped execution tasks.
+- Run the task-store CLI (`backlog-py`) from one checkout only — the main
+  checkout. A worktree has its own copy of `backlog/`; edits from there
+  strand task state in the wrong tree.
+- A file that should exist but doesn't: check local-vs-origin divergence
+  first (`git rev-list --left-right --count HEAD...origin/main`) before
+  spelunking — a missing-in-HEAD file is usually on the other side of a
+  split history, not deleted.
