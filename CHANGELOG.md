@@ -18,6 +18,9 @@ reconstructed from `git log`.
   declaration in `agents.toml`. Opt out with `include_backlog: false` —
   the stamp then carries no backlog trace, and updating an opted-in
   project with the flag off removes the layer-managed wiring.
+- Added: `/handoff` names the current session from `HANDOFF.md` or other project
+  context, then resumes the identified work; built-in `/new` session creation
+  is untouched.
 - Added: initial scaffold — spec, architecture layer map (L0–L7 plus the
   checker-family table with prose/docs and agentic-context lanes), copier
   template (agentic layer), CLI with deterministic shared-file merges, stamp

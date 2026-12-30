@@ -36,16 +36,16 @@ copier copy gh:bengineerdavis/agentic-project-template my-project
 
 ## What a stamped project gets
 
-| Layer | Files |
-| --- | --- |
-| Environment | `mise.toml` fragment merged in (roborev, alint, dotagents, prek, tombi, opencode pins + tasks) |
-| File isolation | worktrunk (`wt`) + one-worktree-per-task workflow docs |
-| Orchestration | `AGENTS.md` section, `.context/ai-rules.md` + `glossary.md`, `.opencode/agents/review-deep.md` |
-| LLM deps | `agents.toml` (pinned skills, subagents, MCP), `dotagents --project install` task, `add-mcp` skill |
-| Review loops | roborev tasks + hook, `mise run review-deep`, `docs/reviews/` |
-| Task management | `backlog/` task store (backlog-py), initialized by the `backlog-init` task |
-| Enforcement | `.alint.yml`, prek hooks |
-| Attribution | `docs/experiments.md`; git-ai tasks/docs (opt-in) |
+| Layer           | Files                                                                                                                         |
+| --------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Environment     | `mise.toml` fragment merged in (roborev, alint, dotagents, prek, tombi, opencode pins + tasks)                                |
+| File isolation  | worktrunk (`wt`) + one-worktree-per-task workflow docs                                                                        |
+| Orchestration   | `AGENTS.md` section, `.context/ai-rules.md` + `glossary.md`, `.opencode/agents/review-deep.md`, contextual `/handoff` command |
+| LLM deps        | `agents.toml` (pinned skills, subagents, MCP), `dotagents --project install` task, `add-mcp` skill                            |
+| Review loops    | roborev tasks + hook, `mise run review-deep`, `docs/reviews/`                                                                 |
+| Task management | `backlog/` task store (backlog-py), initialized by the `backlog-init` task                                                    |
+| Enforcement     | `.alint.yml`, prek hooks                                                                                                      |
+| Attribution     | `docs/experiments.md`; git-ai tasks/docs (opt-in)                                                                             |
 
 Opt-in: `include_consult_llm` (second opinions via consult-llm), `include_git_ai`,
 `mcp_servers`, `extra_skills` — see `copier.yml`.

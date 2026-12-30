@@ -77,6 +77,12 @@ def test_stamped_project_gets_opencode_surface(fresh_stamp: Path) -> None:
     assert (fresh_stamp / ".opencode" / "agents" / "review-deep.md").exists()
 
 
+def test_stamped_project_gets_contextual_handoff_command(fresh_stamp: Path) -> None:
+    command = (fresh_stamp / ".opencode" / "commands" / "handoff.md").read_text()
+    assert "HANDOFF.md" in command
+    assert "Rename the current session" in command
+
+
 def test_stamped_opencode_json_wires_lsp(fresh_stamp: Path) -> None:
     """apt-10 AC2: the lsp section rides the RENDERED_SHARED merge — a
     stamped project gets the alint server wired into opencode.json."""
@@ -104,12 +110,20 @@ def test_update_merge_keeps_project_lsp_entries(tmp_path: Path) -> None:
     from agentic_project_template.merge import merge_json_file
 
     dst = tmp_path / "opencode.json"
-    dst.write_text(json.dumps({
-        "lsp": {"rust": {"command": ["rust-analyzer"], "extensions": [".rs"]}},
-    }, indent=2))
-    merge_json_file(dst, {
-        "lsp": {"alint": {"command": ["alint", "lsp"], "extensions": [".md"]}},
-    })
+    dst.write_text(
+        json.dumps(
+            {
+                "lsp": {"rust": {"command": ["rust-analyzer"], "extensions": [".rs"]}},
+            },
+            indent=2,
+        )
+    )
+    merge_json_file(
+        dst,
+        {
+            "lsp": {"alint": {"command": ["alint", "lsp"], "extensions": [".md"]}},
+        },
+    )
     merged = json.loads(dst.read_text())
     assert merged["lsp"]["rust"]["command"] == ["rust-analyzer"]
     assert merged["lsp"]["alint"]["command"] == ["alint", "lsp"]
@@ -124,19 +138,32 @@ def test_lsp_servers_resolve_through_shims(tmp_path: Path) -> None:
     root = Path(__file__).resolve().parents[1]
     pyright = subprocess.run(
         ["mise", "x", "npm:pyright@1.1.414", "--", "pyright", "--version"],
-        cwd=root, capture_output=True, text=True, timeout=60,
+        cwd=root,
+        capture_output=True,
+        text=True,
+        timeout=60,
     )
     assert pyright.returncode == 0, pyright.stderr
 
     p = subprocess.Popen(
         ["mise", "x", "github:asamarts/alint@0.21.0", "--", "alint", "lsp"],
-        cwd=root, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
-        stderr=subprocess.DEVNULL, text=True,
+        cwd=root,
+        stdin=subprocess.PIPE,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.DEVNULL,
+        text=True,
     )
     try:
-        init = {"jsonrpc": "2.0", "id": 1, "method": "initialize",
-                "params": {"processId": None, "rootUri": f"file://{root}",
-                           "capabilities": {}}}
+        init = {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "initialize",
+            "params": {
+                "processId": None,
+                "rootUri": f"file://{root}",
+                "capabilities": {},
+            },
+        }
         data = json.dumps(init)
         p.stdin.write(f"Content-Length: {len(data)}\r\n\r\n{data}")
         p.stdin.flush()
@@ -176,7 +203,9 @@ def test_stamped_project_gets_agent_doc(fresh_stamp: Path, doc: str) -> None:
 
 
 def test_stamped_project_gets_backlog_workflow_skill(fresh_stamp: Path) -> None:
-    assert (fresh_stamp / ".agents" / "skills" / "backlog-workflow" / "SKILL.md").exists()
+    assert (
+        fresh_stamp / ".agents" / "skills" / "backlog-workflow" / "SKILL.md"
+    ).exists()
 
 
 def test_stamped_agents_toml_declares_backlog_mcp(fresh_stamp: Path) -> None:
@@ -230,9 +259,7 @@ def test_apply_fragments_migrates_legacy_registry_pin(tmp_path: Path) -> None:
     """
     dst = tmp_path / "pre-bump-stamp"
     dst.mkdir()
-    (dst / "mise.toml").write_text(
-        '[tools]\npython = "3.13"\nopencode = "1.18.32"\n'
-    )
+    (dst / "mise.toml").write_text('[tools]\npython = "3.13"\nopencode = "1.18.32"\n')
     apply_fragments(dst)
     tools = tomllib.loads((dst / "mise.toml").read_text())["tools"]
     assert "opencode" not in tools
@@ -294,7 +321,9 @@ def test_stamp_merges_fragments_in_declared_order(tmp_path: Path) -> None:
     # local repos coexist instead of collapsing. worktrunk is declared
     # before tombi, so the guard's local entry leads — cheapest check
     # first, before any linter runs.
-    assert repos[0] == "local", f"declared order puts worktrunk's local first, got {repos}"
+    assert repos[0] == "local", (
+        f"declared order puts worktrunk's local first, got {repos}"
+    )
     assert "tombi" in repos[1], f"tombi follows worktrunk, got {repos}"
     assert repos[2] == "local"  # alint-check follows tombi
 
@@ -370,7 +399,7 @@ def test_wt_config_merge_never_clobbers(tmp_path: Path) -> None:
     warnings = _stamp(dst)
     wt = (dst / ".config" / "wt.toml").read_text()
     assert 'post-start = "npm run dev"' in wt  # base wins
-    assert '[aliases]' in wt and 'deploy = "make deploy"' in wt
+    assert "[aliases]" in wt and 'deploy = "make deploy"' in wt
     assert 'pre-merge = "mise run check"' in wt  # layer fills the gap
     assert any("post-start" in w for w in warnings)
 
@@ -545,7 +574,9 @@ def test_opt_in_flags_render(tmp_path: Path) -> None:
     agents = (dst / "agents.toml").read_text()
     assert "raine/consult-llm" in agents
     assert "[[mcp]]" in agents and "context7" in agents
-    assert (dst / ".consult-llm.yaml").exists() is False  # consult config is a follow-up task
+    assert (
+        dst / ".consult-llm.yaml"
+    ).exists() is False  # consult config is a follow-up task
 
 
 def test_tools_values_are_versions_not_backend_specs(tmp_path: Path) -> None:
@@ -562,7 +593,9 @@ def test_tools_values_are_versions_not_backend_specs(tmp_path: Path) -> None:
     tools = tomllib.loads((dst / "mise.toml").read_text())["tools"]
     for key, value in tools.items():
         if isinstance(value, dict):
-            assert isinstance(value.get("version"), str) and ":" not in value["version"], (
+            assert (
+                isinstance(value.get("version"), str) and ":" not in value["version"]
+            ), (
                 f"tools[{key!r}] table entry: `version` must be a bare "
                 "version string (backend prefixes in the version break mise)"
             )
