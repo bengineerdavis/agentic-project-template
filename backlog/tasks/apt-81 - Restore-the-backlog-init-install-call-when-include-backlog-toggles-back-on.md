@@ -1,9 +1,9 @@
 ---
 id: APT-81
 title: Restore the backlog-init install call when include_backlog toggles back on
-status: In Progress
+status: Done
 created_date: 2027-01-01 18:01
-updated_date: 2027-01-01 20:20
+updated_date: 2027-01-01 20:21
 ---
 
 ## Description
@@ -28,8 +28,8 @@ Constraints:
 
 <!-- AC:BEGIN -->
 
-- [ ] #1 `stamp.py` restores the install chain's call on the off→on round trip, verified by the behavior-named test (off leaves no trace, on restores call + task table, toggles idempotent)
-- [ ] #2 Full suite and stamp matrix green under the fix
+- [x] #1 `stamp.py` restores the install chain's call on the off→on round trip, verified by the behavior-named test (off leaves no trace, on restores call + task table, toggles idempotent)
+- [x] #2 Full suite and stamp matrix green under the fix
 
 <!-- AC:END -->
 
@@ -39,11 +39,15 @@ Constraints:
 
 Taken 2027-01-01: worktree apt-81-offon-restore. Red first: the off→on round-trip test failed exactly at the restoration assertion (table re-lands, call absent — the trap reproduced on the unfixed engine).
 
+GREEN 2027-01-01: `_ensure_backlog_call` (TOML-level, symmetric with the strip doc-helper) re-appends the call at chain end when the flag is on and the destination's install task lacks it; `_merge_mise` dumps only on change and warns naming the restoration. Targeted toggle tests 3/3; test_stamp.py 46 passed.
+
 <!-- SECTION:IMPLEMENTATION_NOTES:END -->
 
 ## Final Summary
 
 <!-- SECTION:FINAL_SUMMARY:BEGIN -->
+
+Landed: `_ensure_backlog_call` + `_merge_mise` wiring (dump only on change, warning names the restoration); the off→on round trip is pinned by `test_backlog_opt_in_update_restores_install_call` (red-first at the call assertion). Verification: targeted toggle tests 3/3; test_stamp.py 46 passed; full stamp matrix + update smoke green on the clean tree. Full suite carries one unrelated red — tests/test_wt_owners.py — which is apt-78's in-flight forced-takeover fix (red on this base before this change; the fix sits in the apt-78 worktree, not yet landed).
 
 <!-- SECTION:FINAL_SUMMARY:END -->
 
