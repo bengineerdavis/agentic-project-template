@@ -47,7 +47,7 @@ GREEN 2027-01-01: `_ensure_backlog_call` (TOML-level, symmetric with the strip d
 
 <!-- SECTION:FINAL_SUMMARY:BEGIN -->
 
-Landed: `_ensure_backlog_call` + `_merge_mise` wiring (dump only on change, warning names the restoration); the off→on round trip is pinned by `test_backlog_opt_in_update_restores_install_call` (red-first at the call assertion). Verification: targeted toggle tests 3/3; test_stamp.py 46 passed; full stamp matrix + update smoke green on the clean tree. Full suite carries one unrelated red — tests/test_wt_owners.py — which is apt-78's in-flight forced-takeover fix (red on this base before this change; the fix sits in the apt-78 worktree, not yet landed).
+Landed: `_ensure_backlog_call` + `_merge_mise` wiring (dump only on change, warning names the restoration); the off→on round trip is pinned by `test_backlog_opt_in_update_restores_install_call` (red-first at the call assertion). Verification: targeted toggle tests 3/3; test_stamp.py 46 passed; full stamp matrix + update smoke green on the clean tree. One local-only red — tests/test_wt_owners.py — did not reproduce in CI on the same base (machine-local git state, not apt-78's in-flight fix; corrected 2027-01-01 from the PR's CI evidence).
 
 <!-- SECTION:FINAL_SUMMARY:END -->
 
