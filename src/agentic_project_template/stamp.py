@@ -65,8 +65,7 @@ def repo_root() -> Path:
     if (here / "copier.yml").exists():
         return here
     raise RuntimeError(
-        "cannot locate agentic-project-template sources; "
-        "set AGENTIC_TEMPLATE_SRC"
+        "cannot locate agentic-project-template sources; set AGENTIC_TEMPLATE_SRC"
     )
 
 
@@ -171,9 +170,30 @@ def _strip_backlog_wiring_doc(doc: dict[str, Any]) -> None:
         install["run"] = install["run"].replace("mise run backlog-init\n", "")
 
 
-def _remove_gated_files(
-    destination: Path, prefixes: tuple[str, ...]
-) -> list[str]:
+def _ensure_backlog_call(doc: dict[str, Any]) -> bool:
+    """Symmetric with _strip_backlog_wiring_doc, for the on-return path.
+
+    include_backlog=true is the layer's contract: an install task that lost
+    the backlog-init call (a prior opt-out strip) gets it re-appended at
+    chain end — the same line at the same terminal position. Base-wins
+    deep_merge would otherwise keep the stripped call absent forever,
+    leaving the returned task defined but never invoked. Returns True when
+    the call was added; a project's own hand-edited install task is touched
+    only by that append, nothing else.
+    """
+    tasks = doc.get("tasks")
+    if not isinstance(tasks, dict):
+        return False
+    install = tasks.get("install")
+    if not isinstance(install, dict) or not isinstance(install.get("run"), str):
+        return False
+    if "mise run backlog-init" in install["run"]:
+        return False
+    install["run"] = install["run"].rstrip("\n") + "\nmise run backlog-init\n"
+    return True
+
+
+def _remove_gated_files(destination: Path, prefixes: tuple[str, ...]) -> list[str]:
     """Remove layer-managed files under gated prefixes (flag turned off).
 
     Only files carrying the managed comment go: a project's own file in
@@ -193,9 +213,7 @@ def _remove_gated_files(
                 p.unlink()
                 warnings.append(f"removed {rel} (include_backlog off)")
             else:
-                warnings.append(
-                    f"kept existing {rel} (not layer-managed)"
-                )
+                warnings.append(f"kept existing {rel} (not layer-managed)")
         for d in sorted(root.rglob("*"), reverse=True):
             if d.is_dir() and not any(d.iterdir()):
                 d.rmdir()
@@ -232,9 +250,7 @@ def apply_fragments(destination: Path) -> list[str]:
             continue
         tool_dir = fragments / "tools" / tool
         if not tool_dir.is_dir():
-            raise FileNotFoundError(
-                f"declared fragment dir missing: {tool_dir}"
-            )
+            raise FileNotFoundError(f"declared fragment dir missing: {tool_dir}")
 
         mise_fragment = tool_dir / "mise.toml"
         if mise_fragment.exists():
@@ -258,9 +274,7 @@ def apply_fragments(destination: Path) -> list[str]:
         if wt_fragment.exists():
             wt_target = destination / ".config" / "wt.toml"
             if wt_target.exists():
-                warnings.extend(
-                    merge_toml_file(wt_target, load_toml(wt_fragment))
-                )
+                warnings.extend(merge_toml_file(wt_target, load_toml(wt_fragment)))
             else:
                 wt_target.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(wt_fragment, wt_target)
@@ -357,16 +371,25 @@ def _merge_mise(
     fragment text (task table + install-chain call) and the destination's
     own doc (stale wiring from a previous stamp). Text-level for fragments
     because deep_merge never removes keys and comments must survive.
+
+    include_backlog=true on a destination that lost the call (the off→on
+    round trip) re-appends it before the merge — base-wins would otherwise
+    keep the stripped install.run, orphaning the returned task.
     """
     mise_target = destination / "mise.toml"
     mise_text = fragment.read_text(encoding="utf-8")
     if not backlog_on:
         mise_text = _strip_backlog_wiring(mise_text)
     if mise_target.exists():
+        base = load_toml(mise_target)
         if not backlog_on:
-            base = load_toml(mise_target)
             _strip_backlog_wiring_doc(base)
             dump_toml(base, mise_target)
+        elif _ensure_backlog_call(base):
+            dump_toml(base, mise_target)
+            warnings.append(
+                "restored 'mise run backlog-init' to tasks.install (include_backlog on)"
+            )
         warnings.extend(merge_mise_fragment(mise_target, tomllib.loads(mise_text)))
     else:
         mise_target.write_text(mise_text, encoding="utf-8")
@@ -377,9 +400,7 @@ def _compose_agents_md_section(fragments: Path, backlog_on: bool) -> str:
     lines in TOOL_FRAGMENT_ORDER (apt-22: declared, not directory-sorted).
     include_backlog=false (apt-24) drops the backlog prose block too."""
     parts = [
-        (fragments / "agents-md-section.md")
-        .read_text(encoding="utf-8")
-        .rstrip("\n")
+        (fragments / "agents-md-section.md").read_text(encoding="utf-8").rstrip("\n")
     ]
     for tool in TOOL_FRAGMENT_ORDER:
         if tool == "backlog-py" and not backlog_on:

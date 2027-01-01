@@ -462,6 +462,36 @@ def test_backlog_opt_out_update_removes_stale_wiring(tmp_path: Path) -> None:
     assert "backlog" not in (dst / "AGENTS.md").read_text().lower()
 
 
+def test_backlog_opt_in_update_restores_install_call(tmp_path: Path) -> None:
+    """The off→on round trip (the apt-22 trap, live in the apt-22 lore): a
+    project stamped with backlog, then opted out, then opted back in —
+    apply_fragments must restore both halves of the wiring the strip
+    removed, not just the task table. deep_merge is base-wins, so the
+    destination's stripped install.run would otherwise orphan the returned
+    task: defined, never invoked.
+    """
+    dst = tmp_path / "toggled-on"
+    dst.mkdir()
+    _stamp(dst)
+    (dst / ".agentic-answers.yml").write_text("include_backlog: false\n")
+    apply_fragments(dst)
+    mise = tomllib.loads((dst / "mise.toml").read_text())
+    assert "backlog-init" not in mise.get("tasks", {})
+    assert "mise run backlog-init" not in mise["tasks"]["install"]["run"]
+
+    (dst / ".agentic-answers.yml").write_text("include_backlog: true\n")
+    apply_fragments(dst)
+    mise = tomllib.loads((dst / "mise.toml").read_text())
+    assert "backlog-init" in mise.get("tasks", {})
+    assert "mise run backlog-init" in mise["tasks"]["install"]["run"]
+
+    # idempotent: a further on-cycle keeps the restored wiring in place
+    run_before = mise["tasks"]["install"]["run"]
+    apply_fragments(dst)
+    mise_again = tomllib.loads((dst / "mise.toml").read_text())
+    assert mise_again["tasks"]["install"]["run"] == run_before
+
+
 LORE_HEADER = (
     "<!-- Managed by lore (https://github.com/BYK/loreai) "
     "— manual edits are imported on next session. -->"
