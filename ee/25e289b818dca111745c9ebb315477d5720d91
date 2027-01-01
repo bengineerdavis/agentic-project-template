@@ -1,0 +1,27 @@
+"backlog/tasks/apt-82 - Record-December-s-session-reliability-observations-restart-kills-identity-forks-edit-resurrection.md"
+  s_4fe633425d5971::t_b7b58e4fb2e2d3 40-46
+  s_4fe633425d5971::t_1e040def8b6e24 4,6,47
+  s_4fe633425d5971::t_d5732848548ec6 3,31-33,48,50
+  s_4fe633425d5971::t_dd28e6369147f1 1-2,5,7-30,34-39,49,51-61
+"backlog/tasks/apt-81 - Restore-the-backlog-init-install-call-when-include-backlog-toggles-back-on.md"
+  s_4fe633425d5971::t_eb2fb71ed27348 31-33
+  s_4fe633425d5971::t_dd28e6369147f1 1-3,5,7-30,34-39,42-54
+  s_4fe633425d5971::t_1e040def8b6e24 4,6
+  s_4fe633425d5971::t_6ac52f2d39be2c 40-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ee25e289b818dca111745c9ebb315477d5720d91",
+  "prompts": {},
+  "sessions": {
+    "s_4fe633425d5971": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_eca352abdffecRhqZYkUTl8WW9",
+        "model": "z-ai/glm-5.3-flash"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
