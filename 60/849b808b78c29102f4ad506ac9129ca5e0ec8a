@@ -1,0 +1,19 @@
+"backlog/tasks/apt-81 - Restore-the-backlog-init-install-call-when-include-backlog-toggles-back-on.md"
+  s_4fe633425d5971::t_f40324d70b3c83 50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "60849b808b78c29102f4ad506ac9129ca5e0ec8a",
+  "prompts": {},
+  "sessions": {
+    "s_4fe633425d5971": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_eca352abdffecRhqZYkUTl8WW9",
+        "model": "z-ai/glm-5.3-flash"
+      },
+      "human_author": "Ben Davis <bengineerdavis@gmail.com>"
+    }
+  }
+}
